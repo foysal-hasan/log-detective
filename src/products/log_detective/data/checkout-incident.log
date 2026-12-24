@@ -1,0 +1,2066 @@
+2026-05-12 14:00:00.500 DEBUG [db-pool] Pool stats active=9 idle=12 waiting=0
+2026-05-12 14:00:10.365 INFO [catalog] GET /items/670 status 200 in 23ms
+2026-05-12 14:00:15.093 INFO [checkout] Order 51491 accepted in 35ms
+2026-05-12 14:00:15.275 INFO [catalog] GET /items/208 status 200 in 15ms
+2026-05-12 14:00:18.379 INFO [catalog] GET /items/777 status 200 in 26ms
+2026-05-12 14:00:19.542 INFO [catalog] GET /items/455 status 200 in 23ms
+2026-05-12 14:00:23.946 INFO [checkout] Order 63266 accepted in 68ms
+2026-05-12 14:00:31.746 INFO [checkout] Order 11686 accepted in 64ms
+2026-05-12 14:00:32.117 INFO [catalog] GET /items/883 status 200 in 15ms
+2026-05-12 14:00:33.679 INFO [catalog] GET /items/12 status 200 in 39ms
+2026-05-12 14:00:35.023 INFO [checkout] Order 21687 accepted in 139ms
+2026-05-12 14:00:38.892 INFO [checkout] Order 75428 accepted in 145ms
+2026-05-12 14:00:44.173 INFO [checkout] Order 79419 accepted in 51ms
+2026-05-12 14:00:46.023 INFO [checkout] Order 29551 accepted in 78ms
+2026-05-12 14:00:47.614 INFO [checkout] Order 11131 accepted in 98ms
+2026-05-12 14:00:49.159 INFO [checkout] Order 13533 accepted in 79ms
+2026-05-12 14:00:49.821 INFO [catalog] GET /items/193 status 200 in 27ms
+2026-05-12 14:00:50.237 INFO [catalog] GET /items/814 status 200 in 11ms
+2026-05-12 14:00:52.623 INFO [checkout] Order 34717 accepted in 134ms
+2026-05-12 14:00:55.668 INFO [checkout] Order 59620 accepted in 137ms
+2026-05-12 14:00:57.825 INFO [checkout] Order 23575 accepted in 55ms
+2026-05-12 14:00:59.797 INFO [checkout] Order 78469 accepted in 88ms
+2026-05-12 14:01:00.500 DEBUG [db-pool] Pool stats active=7 idle=15 waiting=0
+2026-05-12 14:01:00.873 INFO [catalog] GET /items/97 status 200 in 39ms
+2026-05-12 14:01:05.304 INFO [checkout] Order 73375 accepted in 73ms
+2026-05-12 14:01:07.961 INFO [catalog] GET /items/259 status 200 in 30ms
+2026-05-12 14:01:09.316 INFO [checkout] Order 81715 accepted in 128ms
+2026-05-12 14:01:12.788 INFO [catalog] GET /items/211 status 200 in 4ms
+2026-05-12 14:01:14.833 INFO [catalog] GET /items/681 status 200 in 25ms
+2026-05-12 14:01:17.448 INFO [checkout] Order 49781 accepted in 45ms
+2026-05-12 14:01:21.158 WARN [catalog] Slow image fetch for item 65: 1325ms
+2026-05-12 14:01:26.639 INFO [checkout] Order 26196 accepted in 36ms
+2026-05-12 14:01:27.549 INFO [checkout] Order 46407 accepted in 158ms
+2026-05-12 14:01:30.028 INFO [checkout] Order 32470 accepted in 132ms
+2026-05-12 14:01:32.018 INFO [checkout] Order 91348 accepted in 110ms
+2026-05-12 14:01:39.551 INFO [checkout] Order 42459 accepted in 159ms
+2026-05-12 14:01:40.546 INFO [checkout] Order 70069 accepted in 98ms
+2026-05-12 14:01:40.589 INFO [catalog] GET /items/268 status 200 in 27ms
+2026-05-12 14:01:41.816 INFO [catalog] GET /items/157 status 200 in 20ms
+2026-05-12 14:01:42.990 INFO [checkout] Order 95301 accepted in 81ms
+2026-05-12 14:01:44.428 INFO [catalog] GET /items/402 status 200 in 24ms
+2026-05-12 14:01:46.334 INFO [checkout] Order 32188 accepted in 47ms
+2026-05-12 14:01:46.912 INFO [catalog] GET /items/561 status 200 in 19ms
+2026-05-12 14:01:56.652 INFO [checkout] Order 50579 accepted in 110ms
+2026-05-12 14:01:56.798 INFO [catalog] GET /items/227 status 200 in 17ms
+2026-05-12 14:01:59.758 INFO [checkout] Order 48517 accepted in 146ms
+2026-05-12 14:02:00.500 DEBUG [db-pool] Pool stats active=3 idle=14 waiting=0
+2026-05-12 14:02:03.007 INFO [checkout] Order 68545 accepted in 153ms
+2026-05-12 14:02:04.205 INFO [catalog] GET /items/793 status 200 in 14ms
+2026-05-12 14:02:14.479 INFO [checkout] Order 22629 accepted in 128ms
+2026-05-12 14:02:15.155 INFO [checkout] Order 88547 accepted in 122ms
+2026-05-12 14:02:15.618 WARN [catalog] Slow image fetch for item 141: 1731ms
+2026-05-12 14:02:18.773 INFO [checkout] Order 70989 accepted in 55ms
+2026-05-12 14:02:21.462 INFO [checkout] Order 86060 accepted in 119ms
+2026-05-12 14:02:24.897 INFO [catalog] GET /items/369 status 200 in 3ms
+2026-05-12 14:02:25.153 INFO [catalog] GET /items/421 status 200 in 27ms
+2026-05-12 14:02:27.372 INFO [checkout] Order 25014 accepted in 81ms
+2026-05-12 14:02:27.694 INFO [catalog] GET /items/346 status 200 in 27ms
+2026-05-12 14:02:28.322 INFO [checkout] Order 50685 accepted in 134ms
+2026-05-12 14:02:29.793 INFO [checkout] Order 87888 accepted in 120ms
+2026-05-12 14:02:44.774 INFO [checkout] Order 86548 accepted in 96ms
+2026-05-12 14:02:45.632 INFO [checkout] Order 41261 accepted in 123ms
+2026-05-12 14:02:49.002 INFO [checkout] Order 83244 accepted in 57ms
+2026-05-12 14:02:50.999 INFO [checkout] Order 25871 accepted in 143ms
+2026-05-12 14:02:51.391 INFO [catalog] GET /items/837 status 200 in 17ms
+2026-05-12 14:02:54.060 INFO [catalog] GET /items/574 status 200 in 21ms
+2026-05-12 14:02:55.905 INFO [checkout] Order 41131 accepted in 144ms
+2026-05-12 14:02:58.399 INFO [checkout] Order 89477 accepted in 151ms
+2026-05-12 14:02:59.152 INFO [checkout] Order 85515 accepted in 54ms
+2026-05-12 14:03:00.500 DEBUG [db-pool] Pool stats active=8 idle=14 waiting=0
+2026-05-12 14:03:00.929 INFO [catalog] GET /items/403 status 200 in 11ms
+2026-05-12 14:03:04.276 INFO [checkout] Order 38425 accepted in 138ms
+2026-05-12 14:03:04.735 INFO [catalog] GET /items/846 status 200 in 24ms
+2026-05-12 14:03:06.208 INFO [catalog] GET /items/825 status 200 in 25ms
+2026-05-12 14:03:09.541 INFO [checkout] Order 23219 accepted in 108ms
+2026-05-12 14:03:11.244 INFO [checkout] Order 92600 accepted in 151ms
+2026-05-12 14:03:14.643 INFO [catalog] GET /items/413 status 200 in 20ms
+2026-05-12 14:03:16.544 INFO [checkout] Order 10698 accepted in 135ms
+2026-05-12 14:03:19.835 INFO [catalog] GET /items/173 status 200 in 34ms
+2026-05-12 14:03:23.403 INFO [checkout] Order 31342 accepted in 138ms
+2026-05-12 14:03:23.690 INFO [catalog] GET /items/591 status 200 in 18ms
+2026-05-12 14:03:26.151 INFO [checkout] Order 82335 accepted in 78ms
+2026-05-12 14:03:26.425 INFO [catalog] GET /items/589 status 200 in 31ms
+2026-05-12 14:03:28.488 INFO [checkout] Order 79021 accepted in 107ms
+2026-05-12 14:03:29.268 INFO [checkout] Order 35158 accepted in 103ms
+2026-05-12 14:03:31.345 INFO [catalog] GET /items/352 status 200 in 7ms
+2026-05-12 14:03:38.476 INFO [checkout] Order 92655 accepted in 73ms
+2026-05-12 14:03:38.991 INFO [catalog] GET /items/806 status 200 in 32ms
+2026-05-12 14:03:41.611 INFO [catalog] GET /items/243 status 200 in 7ms
+2026-05-12 14:03:42.750 INFO [checkout] Order 69558 accepted in 154ms
+2026-05-12 14:03:45.351 INFO [checkout] Order 94982 accepted in 74ms
+2026-05-12 14:03:46.292 INFO [checkout] Order 51833 accepted in 113ms
+2026-05-12 14:03:48.980 INFO [checkout] Order 44111 accepted in 156ms
+2026-05-12 14:03:49.342 INFO [checkout] Order 52734 accepted in 132ms
+2026-05-12 14:03:50.627 INFO [catalog] GET /items/709 status 200 in 17ms
+2026-05-12 14:03:55.765 INFO [catalog] GET /items/672 status 200 in 18ms
+2026-05-12 14:03:57.268 INFO [catalog] GET /items/29 status 200 in 36ms
+2026-05-12 14:03:59.578 INFO [checkout] Order 21691 accepted in 48ms
+2026-05-12 14:04:00.500 DEBUG [db-pool] Pool stats active=7 idle=12 waiting=0
+2026-05-12 14:04:03.212 INFO [catalog] GET /items/216 status 200 in 36ms
+2026-05-12 14:04:05.429 INFO [checkout] Order 96099 accepted in 71ms
+2026-05-12 14:04:08.771 INFO [checkout] Order 41549 accepted in 38ms
+2026-05-12 14:04:10.347 INFO [checkout] Order 68647 accepted in 47ms
+2026-05-12 14:04:11.657 INFO [checkout] Order 83343 accepted in 156ms
+2026-05-12 14:04:14.631 INFO [checkout] Order 81664 accepted in 136ms
+2026-05-12 14:04:17.765 INFO [checkout] Order 40667 accepted in 146ms
+2026-05-12 14:04:18.989 INFO [catalog] GET /items/24 status 200 in 7ms
+2026-05-12 14:04:20.151 INFO [checkout] Order 35819 accepted in 60ms
+2026-05-12 14:04:23.587 INFO [checkout] Order 85299 accepted in 122ms
+2026-05-12 14:04:25.183 INFO [checkout] Order 45775 accepted in 148ms
+2026-05-12 14:04:35.637 INFO [checkout] Order 20841 accepted in 115ms
+2026-05-12 14:04:36.595 INFO [catalog] GET /items/31 status 200 in 31ms
+2026-05-12 14:04:43.958 INFO [checkout] Order 29382 accepted in 140ms
+2026-05-12 14:04:44.646 INFO [checkout] Order 87137 accepted in 87ms
+2026-05-12 14:04:46.907 INFO [checkout] Order 71457 accepted in 67ms
+2026-05-12 14:04:50.917 INFO [checkout] Order 87745 accepted in 146ms
+2026-05-12 14:04:53.312 INFO [checkout] Order 56436 accepted in 125ms
+2026-05-12 14:04:56.109 INFO [checkout] Order 58084 accepted in 90ms
+2026-05-12 14:04:57.482 INFO [checkout] Order 14371 accepted in 123ms
+2026-05-12 14:04:59.095 INFO [catalog] GET /items/449 status 200 in 39ms
+2026-05-12 14:05:00.500 DEBUG [db-pool] Pool stats active=7 idle=14 waiting=0
+2026-05-12 14:05:07.833 INFO [checkout] Order 68771 accepted in 66ms
+2026-05-12 14:05:08.733 INFO [checkout] Order 89093 accepted in 39ms
+2026-05-12 14:05:09.616 INFO [catalog] GET /items/343 status 200 in 27ms
+2026-05-12 14:05:15.904 INFO [catalog] GET /items/567 status 200 in 12ms
+2026-05-12 14:05:20.828 INFO [checkout] Order 26581 accepted in 49ms
+2026-05-12 14:05:20.866 INFO [catalog] GET /items/780 status 200 in 19ms
+2026-05-12 14:05:23.262 INFO [checkout] Order 68329 accepted in 114ms
+2026-05-12 14:05:25.827 INFO [catalog] GET /items/656 status 200 in 24ms
+2026-05-12 14:05:27.881 INFO [catalog] GET /items/281 status 200 in 10ms
+2026-05-12 14:05:30.326 INFO [checkout] Order 90430 accepted in 69ms
+2026-05-12 14:05:32.091 INFO [catalog] GET /items/702 status 200 in 21ms
+2026-05-12 14:05:33.975 INFO [catalog] GET /items/536 status 200 in 5ms
+2026-05-12 14:05:34.672 INFO [catalog] GET /items/67 status 200 in 26ms
+2026-05-12 14:05:35.505 INFO [catalog] GET /items/588 status 200 in 37ms
+2026-05-12 14:05:36.822 INFO [checkout] Order 22102 accepted in 39ms
+2026-05-12 14:05:37.193 INFO [checkout] Order 59767 accepted in 43ms
+2026-05-12 14:05:40.600 INFO [checkout] Order 69608 accepted in 42ms
+2026-05-12 14:05:41.165 INFO [checkout] Order 10159 accepted in 94ms
+2026-05-12 14:05:42.881 INFO [checkout] Order 35816 accepted in 57ms
+2026-05-12 14:05:43.947 INFO [checkout] Order 60336 accepted in 149ms
+2026-05-12 14:05:44.210 INFO [checkout] Order 57253 accepted in 51ms
+2026-05-12 14:05:49.552 INFO [checkout] Order 29136 accepted in 122ms
+2026-05-12 14:05:50.243 INFO [checkout] Order 35978 accepted in 90ms
+2026-05-12 14:05:51.498 INFO [checkout] Order 79171 accepted in 117ms
+2026-05-12 14:05:52.459 INFO [checkout] Order 35153 accepted in 151ms
+2026-05-12 14:05:54.867 INFO [checkout] Order 83686 accepted in 52ms
+2026-05-12 14:05:55.579 INFO [checkout] Order 10914 accepted in 159ms
+2026-05-12 14:06:00.500 DEBUG [db-pool] Pool stats active=5 idle=10 waiting=0
+2026-05-12 14:06:00.769 INFO [catalog] GET /items/361 status 200 in 10ms
+2026-05-12 14:06:01.819 INFO [checkout] Order 28877 accepted in 115ms
+2026-05-12 14:06:08.357 INFO [checkout] Order 55293 accepted in 43ms
+2026-05-12 14:06:10.055 INFO [checkout] Order 58818 accepted in 98ms
+2026-05-12 14:06:24.802 INFO [catalog] GET /items/646 status 200 in 24ms
+2026-05-12 14:06:25.268 INFO [checkout] Order 67781 accepted in 45ms
+2026-05-12 14:06:27.965 INFO [checkout] Order 85597 accepted in 59ms
+2026-05-12 14:06:29.283 INFO [checkout] Order 96758 accepted in 136ms
+2026-05-12 14:06:32.439 INFO [checkout] Order 40930 accepted in 141ms
+2026-05-12 14:06:35.454 INFO [checkout] Order 14972 accepted in 59ms
+2026-05-12 14:06:36.049 INFO [catalog] GET /items/340 status 200 in 33ms
+2026-05-12 14:06:37.349 INFO [checkout] Order 72239 accepted in 69ms
+2026-05-12 14:06:39.949 INFO [checkout] Order 95451 accepted in 75ms
+2026-05-12 14:06:43.881 INFO [catalog] GET /items/266 status 200 in 40ms
+2026-05-12 14:06:44.825 INFO [catalog] GET /items/305 status 200 in 14ms
+2026-05-12 14:06:48.232 INFO [checkout] Order 96519 accepted in 141ms
+2026-05-12 14:06:50.246 INFO [checkout] Order 30586 accepted in 102ms
+2026-05-12 14:06:55.297 INFO [checkout] Order 91657 accepted in 102ms
+2026-05-12 14:06:57.067 INFO [checkout] Order 18519 accepted in 62ms
+2026-05-12 14:07:00.500 DEBUG [db-pool] Pool stats active=3 idle=15 waiting=0
+2026-05-12 14:07:01.977 INFO [checkout] Order 48668 accepted in 50ms
+2026-05-12 14:07:03.491 INFO [checkout] Order 53801 accepted in 117ms
+2026-05-12 14:07:06.032 INFO [checkout] Order 99621 accepted in 145ms
+2026-05-12 14:07:08.948 INFO [catalog] GET /items/140 status 200 in 23ms
+2026-05-12 14:07:09.052 INFO [catalog] GET /items/526 status 200 in 32ms
+2026-05-12 14:07:12.424 INFO [checkout] Order 35694 accepted in 54ms
+2026-05-12 14:07:13.938 INFO [checkout] Order 37461 accepted in 62ms
+2026-05-12 14:07:19.703 INFO [checkout] Order 18179 accepted in 159ms
+2026-05-12 14:07:22.703 INFO [catalog] GET /items/209 status 200 in 24ms
+2026-05-12 14:07:22.947 INFO [checkout] Order 56467 accepted in 128ms
+2026-05-12 14:07:25.492 INFO [checkout] Order 29009 accepted in 60ms
+2026-05-12 14:07:26.801 INFO [catalog] GET /items/257 status 200 in 35ms
+2026-05-12 14:07:28.445 INFO [checkout] Order 42711 accepted in 133ms
+2026-05-12 14:07:35.873 INFO [checkout] Order 89284 accepted in 145ms
+2026-05-12 14:07:37.584 INFO [checkout] Order 31344 accepted in 142ms
+2026-05-12 14:07:39.120 INFO [checkout] Order 44547 accepted in 91ms
+2026-05-12 14:07:42.949 INFO [catalog] GET /items/383 status 200 in 22ms
+2026-05-12 14:07:43.685 INFO [catalog] GET /items/686 status 200 in 6ms
+2026-05-12 14:07:44.761 INFO [checkout] Order 74336 accepted in 70ms
+2026-05-12 14:07:48.679 INFO [checkout] Order 44626 accepted in 144ms
+2026-05-12 14:07:55.937 INFO [checkout] Order 30240 accepted in 39ms
+2026-05-12 14:07:57.376 INFO [checkout] Order 97074 accepted in 122ms
+2026-05-12 14:07:58.404 INFO [checkout] Order 38499 accepted in 104ms
+2026-05-12 14:07:59.646 INFO [checkout] Order 99056 accepted in 100ms
+2026-05-12 14:08:00.500 DEBUG [db-pool] Pool stats active=8 idle=13 waiting=0
+2026-05-12 14:08:03.049 INFO [checkout] Order 61784 accepted in 83ms
+2026-05-12 14:08:08.333 INFO [checkout] Order 21701 accepted in 153ms
+2026-05-12 14:08:09.543 INFO [checkout] Order 41973 accepted in 151ms
+2026-05-12 14:08:10.155 INFO [checkout] Order 95490 accepted in 61ms
+2026-05-12 14:08:12.559 INFO [checkout] Order 67910 accepted in 88ms
+2026-05-12 14:08:13.012 INFO [checkout] Order 44704 accepted in 85ms
+2026-05-12 14:08:16.332 INFO [checkout] Order 38497 accepted in 139ms
+2026-05-12 14:08:17.350 INFO [checkout] Order 85744 accepted in 105ms
+2026-05-12 14:08:19.768 INFO [checkout] Order 15571 accepted in 38ms
+2026-05-12 14:08:24.194 INFO [checkout] Order 44208 accepted in 47ms
+2026-05-12 14:08:28.183 INFO [checkout] Order 23619 accepted in 36ms
+2026-05-12 14:08:31.972 INFO [checkout] Order 89249 accepted in 99ms
+2026-05-12 14:08:32.605 INFO [catalog] GET /items/633 status 200 in 11ms
+2026-05-12 14:08:34.390 INFO [checkout] Order 73739 accepted in 101ms
+2026-05-12 14:08:37.490 INFO [catalog] GET /items/671 status 200 in 12ms
+2026-05-12 14:08:41.088 INFO [checkout] Order 89978 accepted in 146ms
+2026-05-12 14:08:44.210 INFO [catalog] GET /items/826 status 200 in 34ms
+2026-05-12 14:08:46.823 INFO [checkout] Order 61857 accepted in 67ms
+2026-05-12 14:08:47.675 INFO [catalog] GET /items/560 status 200 in 20ms
+2026-05-12 14:08:47.907 INFO [checkout] Order 94381 accepted in 115ms
+2026-05-12 14:08:49.288 INFO [catalog] GET /items/711 status 200 in 32ms
+2026-05-12 14:08:51.873 INFO [checkout] Order 75837 accepted in 58ms
+2026-05-12 14:08:54.710 INFO [catalog] GET /items/839 status 200 in 5ms
+2026-05-12 14:08:56.486 INFO [checkout] Order 50367 accepted in 99ms
+2026-05-12 14:08:58.799 INFO [catalog] GET /items/352 status 200 in 8ms
+2026-05-12 14:09:00.500 DEBUG [db-pool] Pool stats active=5 idle=14 waiting=0
+2026-05-12 14:09:01.202 INFO [catalog] GET /items/615 status 200 in 28ms
+2026-05-12 14:09:17.029 INFO [checkout] Order 41429 accepted in 54ms
+2026-05-12 14:09:18.846 INFO [checkout] Order 55297 accepted in 65ms
+2026-05-12 14:09:20.372 INFO [catalog] GET /items/8 status 200 in 19ms
+2026-05-12 14:09:26.723 INFO [catalog] GET /items/340 status 200 in 28ms
+2026-05-12 14:09:27.514 INFO [checkout] Order 59200 accepted in 150ms
+2026-05-12 14:09:31.804 INFO [checkout] Order 13774 accepted in 130ms
+2026-05-12 14:09:34.239 INFO [catalog] GET /items/847 status 200 in 37ms
+2026-05-12 14:09:34.824 INFO [checkout] Order 55484 accepted in 77ms
+2026-05-12 14:09:35.831 INFO [checkout] Order 24957 accepted in 75ms
+2026-05-12 14:09:40.119 INFO [checkout] Order 68593 accepted in 108ms
+2026-05-12 14:09:41.425 INFO [checkout] Order 54265 accepted in 82ms
+2026-05-12 14:09:42.121 INFO [checkout] Order 52190 accepted in 45ms
+2026-05-12 14:09:43.712 INFO [catalog] GET /items/550 status 200 in 15ms
+2026-05-12 14:09:45.377 INFO [catalog] GET /items/367 status 200 in 14ms
+2026-05-12 14:09:59.038 INFO [checkout] Order 67238 accepted in 76ms
+2026-05-12 14:10:00.500 DEBUG [db-pool] Pool stats active=8 idle=8 waiting=0
+2026-05-12 14:10:00.707 INFO [checkout] Order 71249 accepted in 100ms
+2026-05-12 14:10:04.976 INFO [checkout] Order 51080 accepted in 102ms
+2026-05-12 14:10:05.722 INFO [checkout] Order 78352 accepted in 45ms
+2026-05-12 14:10:09.210 INFO [checkout] Order 28373 accepted in 157ms
+2026-05-12 14:10:11.110 INFO [checkout] Order 78242 accepted in 38ms
+2026-05-12 14:10:12.918 INFO [catalog] GET /items/22 status 200 in 23ms
+2026-05-12 14:10:17.842 INFO [checkout] Order 88022 accepted in 73ms
+2026-05-12 14:10:18.359 INFO [checkout] Order 69718 accepted in 53ms
+2026-05-12 14:10:20.404 INFO [checkout] Order 38299 accepted in 105ms
+2026-05-12 14:10:21.482 INFO [checkout] Order 41565 accepted in 74ms
+2026-05-12 14:10:25.272 INFO [catalog] GET /items/663 status 200 in 22ms
+2026-05-12 14:10:29.463 INFO [checkout] Order 16025 accepted in 39ms
+2026-05-12 14:10:29.861 INFO [catalog] GET /items/130 status 200 in 30ms
+2026-05-12 14:10:30.267 WARN [catalog] Slow image fetch for item 447: 1479ms
+2026-05-12 14:10:30.377 INFO [catalog] GET /items/217 status 200 in 25ms
+2026-05-12 14:10:35.956 INFO [checkout] Order 79008 accepted in 80ms
+2026-05-12 14:10:36.932 INFO [checkout] Order 91180 accepted in 109ms
+2026-05-12 14:10:37.567 INFO [checkout] Order 51261 accepted in 92ms
+2026-05-12 14:10:38.886 INFO [checkout] Order 53866 accepted in 76ms
+2026-05-12 14:10:39.564 INFO [catalog] GET /items/696 status 200 in 39ms
+2026-05-12 14:10:39.580 INFO [checkout] Order 15592 accepted in 89ms
+2026-05-12 14:10:40.314 INFO [checkout] Order 10040 accepted in 91ms
+2026-05-12 14:10:43.322 INFO [checkout] Order 55071 accepted in 143ms
+2026-05-12 14:10:44.248 INFO [checkout] Order 17188 accepted in 76ms
+2026-05-12 14:10:48.304 INFO [catalog] GET /items/892 status 200 in 4ms
+2026-05-12 14:10:48.672 INFO [checkout] Order 21688 accepted in 59ms
+2026-05-12 14:10:50.826 INFO [checkout] Order 40750 accepted in 132ms
+2026-05-12 14:10:55.882 INFO [checkout] Order 87292 accepted in 45ms
+2026-05-12 14:10:56.943 INFO [checkout] Order 91234 accepted in 42ms
+2026-05-12 14:10:57.460 INFO [checkout] Order 86940 accepted in 78ms
+2026-05-12 14:10:58.393 INFO [catalog] GET /items/388 status 200 in 24ms
+2026-05-12 14:10:59.352 INFO [catalog] GET /items/52 status 200 in 21ms
+2026-05-12 14:11:00.500 DEBUG [db-pool] Pool stats active=8 idle=15 waiting=0
+2026-05-12 14:11:08.848 INFO [checkout] Order 14095 accepted in 131ms
+2026-05-12 14:11:10.752 INFO [checkout] Order 89552 accepted in 85ms
+2026-05-12 14:11:22.606 INFO [checkout] Order 32007 accepted in 35ms
+2026-05-12 14:11:24.941 INFO [checkout] Order 90091 accepted in 49ms
+2026-05-12 14:11:25.588 INFO [checkout] Order 28516 accepted in 98ms
+2026-05-12 14:11:27.054 INFO [catalog] GET /items/391 status 200 in 23ms
+2026-05-12 14:11:29.651 INFO [checkout] Order 16521 accepted in 48ms
+2026-05-12 14:11:30.320 INFO [checkout] Order 58220 accepted in 156ms
+2026-05-12 14:11:36.989 INFO [checkout] Order 35520 accepted in 42ms
+2026-05-12 14:11:40.662 INFO [checkout] Order 73351 accepted in 39ms
+2026-05-12 14:11:42.200 ERROR [mailer] SMTP server closed connection, will retry in 30s
+2026-05-12 14:11:43.318 INFO [checkout] Order 76610 accepted in 80ms
+2026-05-12 14:11:48.970 INFO [checkout] Order 85608 accepted in 77ms
+2026-05-12 14:12:00.500 DEBUG [db-pool] Pool stats active=8 idle=12 waiting=0
+2026-05-12 14:12:02.332 INFO [checkout] Order 63284 accepted in 127ms
+2026-05-12 14:12:07.409 INFO [checkout] Order 75106 accepted in 65ms
+2026-05-12 14:12:08.592 INFO [checkout] Order 84809 accepted in 156ms
+2026-05-12 14:12:13.304 INFO [catalog] GET /items/797 status 200 in 12ms
+2026-05-12 14:12:18.014 INFO [checkout] Order 98046 accepted in 84ms
+2026-05-12 14:12:19.656 INFO [checkout] Order 34251 accepted in 57ms
+2026-05-12 14:12:20.586 INFO [checkout] Order 38421 accepted in 115ms
+2026-05-12 14:12:24.448 INFO [checkout] Order 95463 accepted in 109ms
+2026-05-12 14:12:25.180 INFO [checkout] Order 96263 accepted in 140ms
+2026-05-12 14:12:30.171 INFO [checkout] Order 33767 accepted in 116ms
+2026-05-12 14:12:33.652 INFO [checkout] Order 18798 accepted in 139ms
+2026-05-12 14:12:34.924 INFO [checkout] Order 68296 accepted in 58ms
+2026-05-12 14:12:36.709 INFO [catalog] GET /items/380 status 200 in 11ms
+2026-05-12 14:12:37.375 INFO [catalog] GET /items/494 status 200 in 17ms
+2026-05-12 14:12:39.786 INFO [checkout] Order 85530 accepted in 72ms
+2026-05-12 14:12:40.953 INFO [catalog] GET /items/753 status 200 in 28ms
+2026-05-12 14:12:42.133 INFO [catalog] GET /items/272 status 200 in 25ms
+2026-05-12 14:12:45.950 INFO [checkout] Order 38575 accepted in 89ms
+2026-05-12 14:12:46.169 INFO [checkout] Order 48240 accepted in 101ms
+2026-05-12 14:12:47.076 INFO [checkout] Order 85856 accepted in 75ms
+2026-05-12 14:12:50.387 INFO [checkout] Order 21716 accepted in 132ms
+2026-05-12 14:12:55.060 INFO [checkout] Order 60204 accepted in 91ms
+2026-05-12 14:13:00.500 DEBUG [db-pool] Pool stats active=8 idle=13 waiting=0
+2026-05-12 14:13:00.704 INFO [catalog] GET /items/519 status 200 in 38ms
+2026-05-12 14:13:01.602 INFO [checkout] Order 76946 accepted in 55ms
+2026-05-12 14:13:08.234 INFO [checkout] Order 82074 accepted in 99ms
+2026-05-12 14:13:09.906 INFO [catalog] GET /items/390 status 200 in 29ms
+2026-05-12 14:13:17.581 INFO [checkout] Order 46117 accepted in 61ms
+2026-05-12 14:13:18.733 INFO [checkout] Order 88103 accepted in 95ms
+2026-05-12 14:13:20.539 INFO [checkout] Order 86356 accepted in 154ms
+2026-05-12 14:13:25.428 INFO [checkout] Order 58021 accepted in 83ms
+2026-05-12 14:13:28.271 INFO [catalog] GET /items/764 status 200 in 35ms
+2026-05-12 14:13:31.782 INFO [catalog] GET /items/38 status 200 in 30ms
+2026-05-12 14:13:32.634 INFO [checkout] Order 57830 accepted in 88ms
+2026-05-12 14:13:36.390 INFO [checkout] Order 56968 accepted in 154ms
+2026-05-12 14:13:38.154 INFO [catalog] GET /items/564 status 200 in 9ms
+2026-05-12 14:13:39.927 INFO [checkout] Order 25806 accepted in 51ms
+2026-05-12 14:13:43.441 INFO [checkout] Order 24291 accepted in 69ms
+2026-05-12 14:13:44.076 INFO [catalog] GET /items/163 status 200 in 36ms
+2026-05-12 14:13:45.840 INFO [checkout] Order 71652 accepted in 52ms
+2026-05-12 14:13:47.745 INFO [catalog] GET /items/424 status 200 in 9ms
+2026-05-12 14:13:49.393 INFO [catalog] GET /items/691 status 200 in 9ms
+2026-05-12 14:13:51.600 INFO [checkout] Order 55380 accepted in 83ms
+2026-05-12 14:13:57.614 INFO [checkout] Order 15123 accepted in 152ms
+2026-05-12 14:13:59.157 INFO [checkout] Order 73703 accepted in 45ms
+2026-05-12 14:14:00.129 INFO [checkout] Order 63157 accepted in 145ms
+2026-05-12 14:14:00.383 INFO [catalog] GET /items/543 status 200 in 23ms
+2026-05-12 14:14:00.500 DEBUG [db-pool] Pool stats active=9 idle=9 waiting=0
+2026-05-12 14:14:01.127 INFO [checkout] Order 67075 accepted in 118ms
+2026-05-12 14:14:01.259 INFO [catalog] GET /items/691 status 200 in 6ms
+2026-05-12 14:14:02.659 INFO [checkout] Order 15294 accepted in 122ms
+2026-05-12 14:14:04.160 INFO [checkout] Order 42645 accepted in 110ms
+2026-05-12 14:14:06.886 INFO [checkout] Order 47460 accepted in 136ms
+2026-05-12 14:14:08.977 INFO [checkout] Order 93069 accepted in 71ms
+2026-05-12 14:14:11.746 INFO [catalog] GET /items/56 status 200 in 25ms
+2026-05-12 14:14:14.531 INFO [catalog] GET /items/295 status 200 in 9ms
+2026-05-12 14:14:16.402 INFO [checkout] Order 76751 accepted in 112ms
+2026-05-12 14:14:20.556 INFO [checkout] Order 69950 accepted in 74ms
+2026-05-12 14:14:30.939 INFO [checkout] Order 48587 accepted in 155ms
+2026-05-12 14:14:33.943 INFO [checkout] Order 53135 accepted in 72ms
+2026-05-12 14:14:39.352 INFO [checkout] Order 88147 accepted in 121ms
+2026-05-12 14:14:41.434 INFO [checkout] Order 87543 accepted in 119ms
+2026-05-12 14:14:43.086 INFO [catalog] GET /items/582 status 200 in 13ms
+2026-05-12 14:14:44.361 INFO [checkout] Order 94639 accepted in 112ms
+2026-05-12 14:14:49.688 INFO [checkout] Order 95817 accepted in 38ms
+2026-05-12 14:14:50.516 INFO [checkout] Order 59897 accepted in 130ms
+2026-05-12 14:14:56.574 INFO [catalog] GET /items/787 status 200 in 12ms
+2026-05-12 14:15:00.117 INFO [catalog] GET /items/599 status 200 in 28ms
+2026-05-12 14:15:00.500 DEBUG [db-pool] Pool stats active=6 idle=10 waiting=0
+2026-05-12 14:15:04.352 INFO [checkout] Order 30280 accepted in 142ms
+2026-05-12 14:15:05.454 INFO [checkout] Order 73823 accepted in 134ms
+2026-05-12 14:15:10.886 INFO [checkout] Order 88530 accepted in 149ms
+2026-05-12 14:15:13.034 INFO [catalog] GET /items/81 status 200 in 6ms
+2026-05-12 14:15:17.709 INFO [checkout] Order 48542 accepted in 115ms
+2026-05-12 14:15:18.155 INFO [checkout] Order 67294 accepted in 45ms
+2026-05-12 14:15:19.779 INFO [catalog] GET /items/68 status 200 in 17ms
+2026-05-12 14:15:21.268 INFO [catalog] GET /items/866 status 200 in 13ms
+2026-05-12 14:15:23.059 INFO [catalog] GET /items/838 status 200 in 22ms
+2026-05-12 14:15:28.962 WARN [catalog] Slow image fetch for item 259: 1421ms
+2026-05-12 14:15:29.197 INFO [checkout] Order 55508 accepted in 116ms
+2026-05-12 14:15:34.715 INFO [catalog] GET /items/741 status 200 in 10ms
+2026-05-12 14:15:36.787 INFO [checkout] Order 70889 accepted in 80ms
+2026-05-12 14:15:37.158 INFO [catalog] GET /items/707 status 200 in 4ms
+2026-05-12 14:15:38.058 INFO [checkout] Order 74792 accepted in 106ms
+2026-05-12 14:15:40.926 INFO [checkout] Order 84339 accepted in 88ms
+2026-05-12 14:15:48.409 INFO [checkout] Order 94228 accepted in 129ms
+2026-05-12 14:15:51.664 INFO [catalog] GET /items/445 status 200 in 8ms
+2026-05-12 14:15:55.053 INFO [checkout] Order 15824 accepted in 143ms
+2026-05-12 14:15:57.422 INFO [checkout] Order 49292 accepted in 81ms
+2026-05-12 14:15:58.314 INFO [checkout] Order 91421 accepted in 58ms
+2026-05-12 14:16:00.500 DEBUG [db-pool] Pool stats active=6 idle=8 waiting=0
+2026-05-12 14:16:00.576 INFO [checkout] Order 88807 accepted in 43ms
+2026-05-12 14:16:01.532 INFO [catalog] GET /items/413 status 200 in 10ms
+2026-05-12 14:16:02.352 INFO [checkout] Order 64078 accepted in 125ms
+2026-05-12 14:16:03.921 INFO [catalog] GET /items/154 status 200 in 18ms
+2026-05-12 14:16:04.577 INFO [checkout] Order 73460 accepted in 122ms
+2026-05-12 14:16:08.854 INFO [catalog] GET /items/601 status 200 in 15ms
+2026-05-12 14:16:09.421 INFO [catalog] GET /items/61 status 200 in 17ms
+2026-05-12 14:16:11.463 INFO [checkout] Order 69010 accepted in 107ms
+2026-05-12 14:16:12.556 INFO [checkout] Order 53051 accepted in 99ms
+2026-05-12 14:16:14.775 INFO [checkout] Order 26626 accepted in 134ms
+2026-05-12 14:16:20.446 INFO [checkout] Order 71192 accepted in 42ms
+2026-05-12 14:16:21.886 INFO [checkout] Order 71713 accepted in 148ms
+2026-05-12 14:16:24.004 INFO [catalog] GET /items/678 status 200 in 6ms
+2026-05-12 14:16:28.856 INFO [catalog] GET /items/97 status 200 in 33ms
+2026-05-12 14:16:31.765 INFO [checkout] Order 40624 accepted in 151ms
+2026-05-12 14:16:32.126 INFO [checkout] Order 82472 accepted in 79ms
+2026-05-12 14:16:33.547 INFO [checkout] Order 82254 accepted in 131ms
+2026-05-12 14:16:36.259 INFO [catalog] GET /items/831 status 200 in 39ms
+2026-05-12 14:16:39.937 INFO [catalog] GET /items/498 status 200 in 36ms
+2026-05-12 14:16:39.943 INFO [checkout] Order 29334 accepted in 146ms
+2026-05-12 14:16:40.407 INFO [checkout] Order 66875 accepted in 112ms
+2026-05-12 14:16:41.391 INFO [checkout] Order 45821 accepted in 137ms
+2026-05-12 14:16:48.602 INFO [catalog] GET /items/635 status 200 in 3ms
+2026-05-12 14:16:51.051 INFO [catalog] GET /items/355 status 200 in 6ms
+2026-05-12 14:16:51.447 INFO [checkout] Order 62291 accepted in 81ms
+2026-05-12 14:16:54.470 INFO [catalog] GET /items/148 status 200 in 15ms
+2026-05-12 14:16:57.066 INFO [catalog] GET /items/538 status 200 in 18ms
+2026-05-12 14:16:59.592 INFO [checkout] Order 37406 accepted in 135ms
+2026-05-12 14:17:00.500 DEBUG [db-pool] Pool stats active=7 idle=12 waiting=0
+2026-05-12 14:17:01.687 INFO [checkout] Order 30990 accepted in 46ms
+2026-05-12 14:17:02.272 INFO [checkout] Order 93780 accepted in 81ms
+2026-05-12 14:17:07.674 INFO [checkout] Order 78334 accepted in 137ms
+2026-05-12 14:17:09.387 INFO [checkout] Order 37770 accepted in 42ms
+2026-05-12 14:17:11.187 WARN [catalog] Slow image fetch for item 643: 1827ms
+2026-05-12 14:17:11.695 INFO [checkout] Order 16980 accepted in 139ms
+2026-05-12 14:17:14.408 INFO [catalog] GET /items/455 status 200 in 16ms
+2026-05-12 14:17:14.977 INFO [checkout] Order 50972 accepted in 150ms
+2026-05-12 14:17:16.689 INFO [catalog] GET /items/614 status 200 in 26ms
+2026-05-12 14:17:17.759 INFO [checkout] Order 78410 accepted in 77ms
+2026-05-12 14:17:19.517 INFO [checkout] Order 82133 accepted in 85ms
+2026-05-12 14:17:20.412 INFO [checkout] Order 46678 accepted in 85ms
+2026-05-12 14:17:22.918 INFO [checkout] Order 59988 accepted in 138ms
+2026-05-12 14:17:23.350 INFO [checkout] Order 54445 accepted in 61ms
+2026-05-12 14:17:29.372 INFO [catalog] GET /items/669 status 200 in 23ms
+2026-05-12 14:17:37.458 INFO [catalog] GET /items/489 status 200 in 35ms
+2026-05-12 14:17:45.960 INFO [checkout] Order 60590 accepted in 145ms
+2026-05-12 14:17:46.087 INFO [catalog] GET /items/588 status 200 in 4ms
+2026-05-12 14:17:46.652 INFO [checkout] Order 49170 accepted in 113ms
+2026-05-12 14:17:48.717 INFO [checkout] Order 14527 accepted in 141ms
+2026-05-12 14:17:56.720 INFO [catalog] GET /items/120 status 200 in 36ms
+2026-05-12 14:17:57.157 INFO [checkout] Order 78472 accepted in 132ms
+2026-05-12 14:17:57.515 INFO [catalog] GET /items/206 status 200 in 17ms
+2026-05-12 14:17:58.801 INFO [catalog] GET /items/28 status 200 in 10ms
+2026-05-12 14:18:00.500 DEBUG [db-pool] Pool stats active=4 idle=14 waiting=0
+2026-05-12 14:18:01.208 WARN [catalog] Slow image fetch for item 454: 1299ms
+2026-05-12 14:18:04.559 INFO [catalog] GET /items/32 status 200 in 23ms
+2026-05-12 14:18:05.382 INFO [catalog] GET /items/261 status 200 in 10ms
+2026-05-12 14:18:06.385 INFO [checkout] Order 50185 accepted in 143ms
+2026-05-12 14:18:07.811 INFO [checkout] Order 38218 accepted in 37ms
+2026-05-12 14:18:11.377 INFO [checkout] Order 37114 accepted in 160ms
+2026-05-12 14:18:13.618 INFO [checkout] Order 89495 accepted in 98ms
+2026-05-12 14:18:18.922 INFO [checkout] Order 15411 accepted in 154ms
+2026-05-12 14:18:20.534 INFO [checkout] Order 32976 accepted in 89ms
+2026-05-12 14:18:23.627 INFO [checkout] Order 19203 accepted in 75ms
+2026-05-12 14:18:25.593 INFO [catalog] GET /items/316 status 200 in 4ms
+2026-05-12 14:18:30.686 INFO [checkout] Order 79932 accepted in 110ms
+2026-05-12 14:18:31.411 INFO [catalog] GET /items/539 status 200 in 14ms
+2026-05-12 14:18:34.668 INFO [checkout] Order 90584 accepted in 96ms
+2026-05-12 14:18:36.011 INFO [checkout] Order 87358 accepted in 142ms
+2026-05-12 14:18:39.208 INFO [checkout] Order 22309 accepted in 53ms
+2026-05-12 14:18:41.369 INFO [checkout] Order 11145 accepted in 45ms
+2026-05-12 14:18:45.335 INFO [checkout] Order 63247 accepted in 78ms
+2026-05-12 14:18:51.832 INFO [checkout] Order 27957 accepted in 111ms
+2026-05-12 14:18:53.848 INFO [checkout] Order 15898 accepted in 48ms
+2026-05-12 14:18:54.736 WARN [catalog] Slow image fetch for item 786: 1516ms
+2026-05-12 14:18:55.402 INFO [catalog] GET /items/618 status 200 in 11ms
+2026-05-12 14:18:56.214 INFO [checkout] Order 70632 accepted in 114ms
+2026-05-12 14:18:57.896 INFO [catalog] GET /items/562 status 200 in 34ms
+2026-05-12 14:18:58.931 INFO [checkout] Order 81282 accepted in 89ms
+2026-05-12 14:18:59.276 INFO [checkout] Order 29971 accepted in 51ms
+2026-05-12 14:19:00.285 INFO [checkout] Order 31441 accepted in 135ms
+2026-05-12 14:19:00.500 DEBUG [db-pool] Pool stats active=8 idle=10 waiting=0
+2026-05-12 14:19:01.839 INFO [catalog] GET /items/438 status 200 in 31ms
+2026-05-12 14:19:06.485 INFO [checkout] Order 12004 accepted in 149ms
+2026-05-12 14:19:07.153 INFO [checkout] Order 98682 accepted in 138ms
+2026-05-12 14:19:07.240 INFO [catalog] GET /items/848 status 200 in 9ms
+2026-05-12 14:19:09.014 INFO [catalog] GET /items/650 status 200 in 14ms
+2026-05-12 14:19:09.563 INFO [checkout] Order 50820 accepted in 85ms
+2026-05-12 14:19:10.139 INFO [checkout] Order 36296 accepted in 75ms
+2026-05-12 14:19:11.032 INFO [catalog] GET /items/655 status 200 in 9ms
+2026-05-12 14:19:19.930 INFO [catalog] GET /items/421 status 200 in 14ms
+2026-05-12 14:19:20.053 INFO [catalog] GET /items/31 status 200 in 15ms
+2026-05-12 14:19:20.072 INFO [checkout] Order 50012 accepted in 66ms
+2026-05-12 14:19:21.331 INFO [checkout] Order 70602 accepted in 110ms
+2026-05-12 14:19:34.066 INFO [checkout] Order 78892 accepted in 100ms
+2026-05-12 14:19:40.743 INFO [checkout] Order 60005 accepted in 42ms
+2026-05-12 14:19:45.015 INFO [catalog] GET /items/412 status 200 in 20ms
+2026-05-12 14:19:48.925 INFO [checkout] Order 54456 accepted in 52ms
+2026-05-12 14:19:59.129 INFO [checkout] Order 20256 accepted in 85ms
+2026-05-12 14:20:00.500 DEBUG [db-pool] Pool stats active=8 idle=11 waiting=0
+2026-05-12 14:20:05.959 INFO [checkout] Order 11729 accepted in 35ms
+2026-05-12 14:20:06.599 INFO [checkout] Order 98062 accepted in 109ms
+2026-05-12 14:20:06.719 INFO [catalog] GET /items/574 status 200 in 8ms
+2026-05-12 14:20:07.577 INFO [checkout] Order 50966 accepted in 147ms
+2026-05-12 14:20:08.219 INFO [checkout] Order 17216 accepted in 86ms
+2026-05-12 14:20:09.501 INFO [checkout] Order 62750 accepted in 156ms
+2026-05-12 14:20:15.317 INFO [checkout] Order 23101 accepted in 53ms
+2026-05-12 14:20:16.220 INFO [checkout] Order 44622 accepted in 90ms
+2026-05-12 14:20:16.669 INFO [catalog] GET /items/466 status 200 in 31ms
+2026-05-12 14:20:17.326 INFO [catalog] GET /items/11 status 200 in 4ms
+2026-05-12 14:20:18.438 INFO [catalog] GET /items/663 status 200 in 35ms
+2026-05-12 14:20:21.320 INFO [catalog] GET /items/239 status 200 in 15ms
+2026-05-12 14:20:21.692 INFO [checkout] Order 33411 accepted in 145ms
+2026-05-12 14:20:30.829 INFO [catalog] GET /items/761 status 200 in 30ms
+2026-05-12 14:20:33.753 INFO [catalog] GET /items/692 status 200 in 13ms
+2026-05-12 14:20:35.083 INFO [checkout] Order 34055 accepted in 111ms
+2026-05-12 14:20:38.502 INFO [checkout] Order 86968 accepted in 124ms
+2026-05-12 14:20:41.304 INFO [catalog] GET /items/45 status 200 in 40ms
+2026-05-12 14:20:43.210 INFO [checkout] Order 82760 accepted in 46ms
+2026-05-12 14:20:44.245 INFO [checkout] Order 62377 accepted in 46ms
+2026-05-12 14:20:44.564 INFO [catalog] GET /items/770 status 200 in 4ms
+2026-05-12 14:20:46.564 INFO [checkout] Order 15970 accepted in 38ms
+2026-05-12 14:20:49.325 INFO [checkout] Order 31010 accepted in 139ms
+2026-05-12 14:20:53.933 INFO [checkout] Order 69710 accepted in 109ms
+2026-05-12 14:21:00.500 DEBUG [db-pool] Pool stats active=7 idle=12 waiting=0
+2026-05-12 14:21:05.431 INFO [catalog] GET /items/137 status 200 in 34ms
+2026-05-12 14:21:06.386 INFO [checkout] Order 80088 accepted in 91ms
+2026-05-12 14:21:09.040 INFO [checkout] Order 85421 accepted in 157ms
+2026-05-12 14:21:11.572 INFO [checkout] Order 14840 accepted in 85ms
+2026-05-12 14:21:11.592 INFO [catalog] GET /items/29 status 200 in 18ms
+2026-05-12 14:21:13.552 INFO [checkout] Order 58666 accepted in 127ms
+2026-05-12 14:21:19.017 INFO [catalog] GET /items/668 status 200 in 8ms
+2026-05-12 14:21:22.238 INFO [checkout] Order 52933 accepted in 77ms
+2026-05-12 14:21:24.820 INFO [checkout] Order 81362 accepted in 85ms
+2026-05-12 14:21:25.275 INFO [checkout] Order 54637 accepted in 53ms
+2026-05-12 14:21:26.381 INFO [catalog] GET /items/533 status 200 in 17ms
+2026-05-12 14:21:30.157 INFO [catalog] GET /items/627 status 200 in 23ms
+2026-05-12 14:21:32.768 INFO [checkout] Order 48842 accepted in 154ms
+2026-05-12 14:21:32.845 INFO [catalog] GET /items/885 status 200 in 33ms
+2026-05-12 14:21:34.685 INFO [catalog] GET /items/570 status 200 in 27ms
+2026-05-12 14:21:41.244 INFO [catalog] GET /items/189 status 200 in 37ms
+2026-05-12 14:21:44.718 INFO [catalog] GET /items/577 status 200 in 26ms
+2026-05-12 14:21:44.981 INFO [checkout] Order 54482 accepted in 116ms
+2026-05-12 14:21:50.651 INFO [checkout] Order 53554 accepted in 126ms
+2026-05-12 14:21:53.842 INFO [checkout] Order 69165 accepted in 151ms
+2026-05-12 14:21:57.376 INFO [catalog] GET /items/554 status 200 in 39ms
+2026-05-12 14:21:58.658 INFO [checkout] Order 26571 accepted in 155ms
+2026-05-12 14:21:59.858 INFO [checkout] Order 87033 accepted in 83ms
+2026-05-12 14:22:00.500 DEBUG [db-pool] Pool stats active=9 idle=12 waiting=0
+2026-05-12 14:22:02.486 INFO [checkout] Order 98482 accepted in 126ms
+2026-05-12 14:22:03.953 INFO [checkout] Order 22642 accepted in 126ms
+2026-05-12 14:22:05.280 INFO [checkout] Order 57490 accepted in 156ms
+2026-05-12 14:22:07.094 INFO [catalog] GET /items/495 status 200 in 40ms
+2026-05-12 14:22:09.186 INFO [checkout] Order 16127 accepted in 92ms
+2026-05-12 14:22:12.917 INFO [checkout] Order 34464 accepted in 81ms
+2026-05-12 14:22:16.503 INFO [checkout] Order 73232 accepted in 114ms
+2026-05-12 14:22:17.266 INFO [checkout] Order 14837 accepted in 54ms
+2026-05-12 14:22:20.614 INFO [checkout] Order 54936 accepted in 123ms
+2026-05-12 14:22:23.453 INFO [checkout] Order 67513 accepted in 105ms
+2026-05-12 14:22:24.281 INFO [checkout] Order 60478 accepted in 99ms
+2026-05-12 14:22:25.390 INFO [checkout] Order 52473 accepted in 62ms
+2026-05-12 14:22:30.502 INFO [checkout] Order 79877 accepted in 47ms
+2026-05-12 14:22:32.152 INFO [checkout] Order 43928 accepted in 71ms
+2026-05-12 14:22:34.962 INFO [checkout] Order 97711 accepted in 35ms
+2026-05-12 14:22:36.387 INFO [checkout] Order 23110 accepted in 50ms
+2026-05-12 14:22:38.017 INFO [checkout] Order 97526 accepted in 35ms
+2026-05-12 14:22:42.142 INFO [checkout] Order 30503 accepted in 123ms
+2026-05-12 14:22:44.864 INFO [catalog] GET /items/187 status 200 in 38ms
+2026-05-12 14:22:47.438 INFO [checkout] Order 56453 accepted in 157ms
+2026-05-12 14:22:48.167 INFO [checkout] Order 33062 accepted in 129ms
+2026-05-12 14:22:49.171 INFO [checkout] Order 71853 accepted in 126ms
+2026-05-12 14:22:50.332 INFO [checkout] Order 61603 accepted in 44ms
+2026-05-12 14:22:51.830 INFO [checkout] Order 76085 accepted in 55ms
+2026-05-12 14:22:52.803 INFO [checkout] Order 97957 accepted in 37ms
+2026-05-12 14:22:53.285 INFO [checkout] Order 99371 accepted in 96ms
+2026-05-12 14:22:56.604 INFO [checkout] Order 37216 accepted in 112ms
+2026-05-12 14:23:00.500 DEBUG [db-pool] Pool stats active=9 idle=9 waiting=0
+2026-05-12 14:23:01.598 INFO [checkout] Order 29997 accepted in 53ms
+2026-05-12 14:23:02.334 INFO [checkout] Order 12496 accepted in 130ms
+2026-05-12 14:23:03.980 INFO [checkout] Order 51232 accepted in 123ms
+2026-05-12 14:23:06.662 WARN [catalog] Slow image fetch for item 355: 1833ms
+2026-05-12 14:23:07.753 INFO [checkout] Order 30397 accepted in 95ms
+2026-05-12 14:23:08.806 INFO [checkout] Order 51039 accepted in 92ms
+2026-05-12 14:23:17.273 INFO [checkout] Order 34145 accepted in 149ms
+2026-05-12 14:23:18.644 INFO [checkout] Order 32669 accepted in 103ms
+2026-05-12 14:23:22.938 INFO [catalog] GET /items/455 status 200 in 23ms
+2026-05-12 14:23:24.145 INFO [checkout] Order 70896 accepted in 151ms
+2026-05-12 14:23:24.339 INFO [catalog] GET /items/431 status 200 in 37ms
+2026-05-12 14:23:29.129 INFO [checkout] Order 28454 accepted in 76ms
+2026-05-12 14:23:32.262 INFO [checkout] Order 43598 accepted in 66ms
+2026-05-12 14:23:34.738 INFO [catalog] GET /items/833 status 200 in 13ms
+2026-05-12 14:23:39.094 INFO [checkout] Order 41671 accepted in 50ms
+2026-05-12 14:23:42.282 INFO [catalog] GET /items/266 status 200 in 24ms
+2026-05-12 14:23:46.304 WARN [catalog] Slow image fetch for item 256: 1216ms
+2026-05-12 14:23:46.309 INFO [catalog] GET /items/207 status 200 in 12ms
+2026-05-12 14:23:46.854 INFO [checkout] Order 39748 accepted in 122ms
+2026-05-12 14:23:47.593 INFO [catalog] GET /items/561 status 200 in 7ms
+2026-05-12 14:23:48.110 INFO [catalog] GET /items/1 status 200 in 33ms
+2026-05-12 14:23:48.312 INFO [checkout] Order 57240 accepted in 153ms
+2026-05-12 14:23:50.829 INFO [checkout] Order 13152 accepted in 76ms
+2026-05-12 14:24:00.500 DEBUG [db-pool] Pool stats active=4 idle=9 waiting=0
+2026-05-12 14:24:03.128 INFO [checkout] Order 80307 accepted in 139ms
+2026-05-12 14:24:04.349 INFO [checkout] Order 20876 accepted in 53ms
+2026-05-12 14:24:05.759 INFO [checkout] Order 56455 accepted in 97ms
+2026-05-12 14:24:05.781 INFO [catalog] GET /items/630 status 200 in 34ms
+2026-05-12 14:24:06.319 INFO [checkout] Order 12458 accepted in 82ms
+2026-05-12 14:24:09.050 INFO [checkout] Order 31041 accepted in 96ms
+2026-05-12 14:24:11.067 INFO [checkout] Order 91887 accepted in 141ms
+2026-05-12 14:24:13.667 INFO [checkout] Order 70812 accepted in 56ms
+2026-05-12 14:24:15.275 INFO [checkout] Order 63570 accepted in 104ms
+2026-05-12 14:24:15.433 INFO [catalog] GET /items/720 status 200 in 22ms
+2026-05-12 14:24:16.006 INFO [checkout] Order 47632 accepted in 61ms
+2026-05-12 14:24:23.455 INFO [catalog] GET /items/398 status 200 in 10ms
+2026-05-12 14:24:23.643 INFO [checkout] Order 69579 accepted in 144ms
+2026-05-12 14:24:26.189 INFO [checkout] Order 12068 accepted in 90ms
+2026-05-12 14:24:26.430 INFO [catalog] GET /items/625 status 200 in 13ms
+2026-05-12 14:24:27.584 INFO [checkout] Order 44448 accepted in 112ms
+2026-05-12 14:24:33.820 INFO [checkout] Order 77613 accepted in 129ms
+2026-05-12 14:24:34.446 INFO [catalog] GET /items/469 status 200 in 31ms
+2026-05-12 14:24:35.581 INFO [checkout] Order 87584 accepted in 42ms
+2026-05-12 14:24:39.072 INFO [checkout] Order 22471 accepted in 58ms
+2026-05-12 14:24:40.289 INFO [checkout] Order 26026 accepted in 71ms
+2026-05-12 14:24:41.828 INFO [checkout] Order 21775 accepted in 49ms
+2026-05-12 14:24:43.502 INFO [checkout] Order 83216 accepted in 131ms
+2026-05-12 14:24:44.480 INFO [checkout] Order 22023 accepted in 92ms
+2026-05-12 14:24:47.695 INFO [catalog] GET /items/757 status 200 in 38ms
+2026-05-12 14:24:54.614 INFO [checkout] Order 18284 accepted in 104ms
+2026-05-12 14:24:56.144 INFO [checkout] Order 24171 accepted in 67ms
+2026-05-12 14:24:56.796 INFO [catalog] GET /items/185 status 200 in 10ms
+2026-05-12 14:24:57.747 INFO [catalog] GET /items/235 status 200 in 31ms
+2026-05-12 14:24:57.858 INFO [checkout] Order 24306 accepted in 148ms
+2026-05-12 14:24:59.611 INFO [checkout] Order 33246 accepted in 140ms
+2026-05-12 14:25:00.500 DEBUG [db-pool] Pool stats active=3 idle=8 waiting=0
+2026-05-12 14:25:01.028 INFO [checkout] Order 71699 accepted in 136ms
+2026-05-12 14:25:01.460 INFO [catalog] GET /items/281 status 200 in 9ms
+2026-05-12 14:25:04.932 INFO [catalog] GET /items/784 status 200 in 23ms
+2026-05-12 14:25:10.722 INFO [checkout] Order 86777 accepted in 129ms
+2026-05-12 14:25:11.944 INFO [checkout] Order 64407 accepted in 92ms
+2026-05-12 14:25:13.249 INFO [checkout] Order 81520 accepted in 141ms
+2026-05-12 14:25:18.222 INFO [catalog] GET /items/255 status 200 in 34ms
+2026-05-12 14:25:19.655 INFO [checkout] Order 25343 accepted in 64ms
+2026-05-12 14:25:20.565 INFO [catalog] GET /items/188 status 200 in 10ms
+2026-05-12 14:25:20.968 INFO [checkout] Order 92721 accepted in 59ms
+2026-05-12 14:25:21.829 INFO [checkout] Order 22107 accepted in 83ms
+2026-05-12 14:25:22.289 INFO [checkout] Order 55962 accepted in 98ms
+2026-05-12 14:25:23.481 INFO [checkout] Order 69843 accepted in 83ms
+2026-05-12 14:25:26.817 INFO [catalog] GET /items/580 status 200 in 22ms
+2026-05-12 14:25:28.300 INFO [catalog] GET /items/526 status 200 in 39ms
+2026-05-12 14:25:28.749 INFO [checkout] Order 42358 accepted in 88ms
+2026-05-12 14:25:34.777 INFO [checkout] Order 26865 accepted in 108ms
+2026-05-12 14:25:35.136 INFO [checkout] Order 62352 accepted in 83ms
+2026-05-12 14:25:42.369 INFO [checkout] Order 93983 accepted in 94ms
+2026-05-12 14:25:45.573 INFO [checkout] Order 18843 accepted in 126ms
+2026-05-12 14:25:48.226 INFO [checkout] Order 48522 accepted in 53ms
+2026-05-12 14:25:53.506 INFO [checkout] Order 92795 accepted in 39ms
+2026-05-12 14:25:54.837 INFO [checkout] Order 10442 accepted in 91ms
+2026-05-12 14:26:00.500 DEBUG [db-pool] Pool stats active=3 idle=10 waiting=0
+2026-05-12 14:26:00.572 INFO [checkout] Order 22515 accepted in 82ms
+2026-05-12 14:26:02.859 INFO [checkout] Order 77483 accepted in 84ms
+2026-05-12 14:26:03.952 INFO [checkout] Order 55578 accepted in 97ms
+2026-05-12 14:26:09.411 INFO [checkout] Order 62554 accepted in 97ms
+2026-05-12 14:26:11.111 INFO [checkout] Order 44671 accepted in 85ms
+2026-05-12 14:26:12.024 INFO [catalog] GET /items/384 status 200 in 6ms
+2026-05-12 14:26:13.151 INFO [checkout] Order 31905 accepted in 57ms
+2026-05-12 14:26:15.647 INFO [checkout] Order 75937 accepted in 47ms
+2026-05-12 14:26:21.397 INFO [checkout] Order 83806 accepted in 67ms
+2026-05-12 14:26:24.927 INFO [checkout] Order 91142 accepted in 121ms
+2026-05-12 14:26:28.661 INFO [checkout] Order 28628 accepted in 150ms
+2026-05-12 14:26:30.447 INFO [checkout] Order 41430 accepted in 160ms
+2026-05-12 14:26:32.523 INFO [checkout] Order 48517 accepted in 61ms
+2026-05-12 14:26:37.761 INFO [catalog] GET /items/710 status 200 in 13ms
+2026-05-12 14:26:38.563 INFO [catalog] GET /items/402 status 200 in 33ms
+2026-05-12 14:26:38.900 INFO [checkout] Order 78614 accepted in 102ms
+2026-05-12 14:26:39.944 INFO [checkout] Order 47753 accepted in 37ms
+2026-05-12 14:26:40.411 INFO [catalog] GET /items/792 status 200 in 27ms
+2026-05-12 14:26:41.364 INFO [checkout] Order 98572 accepted in 57ms
+2026-05-12 14:26:44.444 INFO [checkout] Order 81457 accepted in 115ms
+2026-05-12 14:26:45.550 INFO [checkout] Order 69457 accepted in 124ms
+2026-05-12 14:26:48.628 INFO [checkout] Order 14614 accepted in 134ms
+2026-05-12 14:26:48.996 INFO [catalog] GET /items/150 status 200 in 30ms
+2026-05-12 14:26:49.597 INFO [checkout] Order 27037 accepted in 118ms
+2026-05-12 14:26:51.341 INFO [checkout] Order 12322 accepted in 155ms
+2026-05-12 14:26:56.051 INFO [checkout] Order 90809 accepted in 125ms
+2026-05-12 14:26:56.652 INFO [catalog] GET /items/492 status 200 in 29ms
+2026-05-12 14:26:59.436 INFO [catalog] GET /items/505 status 200 in 22ms
+2026-05-12 14:27:00.500 DEBUG [db-pool] Pool stats active=4 idle=12 waiting=0
+2026-05-12 14:27:02.819 INFO [catalog] GET /items/540 status 200 in 17ms
+2026-05-12 14:27:02.919 INFO [checkout] Order 25101 accepted in 110ms
+2026-05-12 14:27:04.514 INFO [catalog] GET /items/243 status 200 in 33ms
+2026-05-12 14:27:08.592 INFO [checkout] Order 79225 accepted in 117ms
+2026-05-12 14:27:09.522 INFO [checkout] Order 11031 accepted in 151ms
+2026-05-12 14:27:10.457 INFO [checkout] Order 70213 accepted in 138ms
+2026-05-12 14:27:11.832 INFO [catalog] GET /items/740 status 200 in 16ms
+2026-05-12 14:27:14.735 INFO [catalog] GET /items/221 status 200 in 19ms
+2026-05-12 14:27:18.583 INFO [checkout] Order 15352 accepted in 35ms
+2026-05-12 14:27:22.884 INFO [checkout] Order 47686 accepted in 63ms
+2026-05-12 14:27:23.718 INFO [checkout] Order 91831 accepted in 97ms
+2026-05-12 14:27:26.827 INFO [checkout] Order 10043 accepted in 55ms
+2026-05-12 14:27:29.853 INFO [checkout] Order 64186 accepted in 101ms
+2026-05-12 14:27:30.735 INFO [checkout] Order 18430 accepted in 130ms
+2026-05-12 14:27:32.931 INFO [checkout] Order 50276 accepted in 77ms
+2026-05-12 14:27:35.714 INFO [catalog] GET /items/316 status 200 in 21ms
+2026-05-12 14:27:36.721 INFO [catalog] GET /items/344 status 200 in 38ms
+2026-05-12 14:27:36.758 INFO [checkout] Order 29938 accepted in 51ms
+2026-05-12 14:27:37.063 INFO [catalog] GET /items/615 status 200 in 6ms
+2026-05-12 14:27:37.166 INFO [checkout] Order 83948 accepted in 59ms
+2026-05-12 14:27:39.063 INFO [checkout] Order 65287 accepted in 144ms
+2026-05-12 14:27:40.606 INFO [checkout] Order 36640 accepted in 64ms
+2026-05-12 14:27:42.761 INFO [checkout] Order 13309 accepted in 124ms
+2026-05-12 14:27:44.970 INFO [checkout] Order 80992 accepted in 151ms
+2026-05-12 14:27:49.960 INFO [checkout] Order 36466 accepted in 78ms
+2026-05-12 14:27:52.316 INFO [checkout] Order 21167 accepted in 152ms
+2026-05-12 14:27:52.909 INFO [catalog] GET /items/31 status 200 in 36ms
+2026-05-12 14:27:55.805 INFO [checkout] Order 37268 accepted in 94ms
+2026-05-12 14:27:57.167 INFO [checkout] Order 86298 accepted in 60ms
+2026-05-12 14:27:58.177 INFO [checkout] Order 44249 accepted in 83ms
+2026-05-12 14:28:00.500 DEBUG [db-pool] Pool stats active=6 idle=10 waiting=0
+2026-05-12 14:28:01.437 INFO [checkout] Order 94514 accepted in 73ms
+2026-05-12 14:28:03.692 INFO [catalog] GET /items/884 status 200 in 20ms
+2026-05-12 14:28:09.354 INFO [checkout] Order 10533 accepted in 157ms
+2026-05-12 14:28:12.374 INFO [checkout] Order 24960 accepted in 157ms
+2026-05-12 14:28:14.175 INFO [checkout] Order 41330 accepted in 124ms
+2026-05-12 14:28:18.594 INFO [checkout] Order 53911 accepted in 128ms
+2026-05-12 14:28:21.589 INFO [checkout] Order 99254 accepted in 41ms
+2026-05-12 14:28:23.655 INFO [catalog] GET /items/555 status 200 in 15ms
+2026-05-12 14:28:23.966 INFO [checkout] Order 80400 accepted in 58ms
+2026-05-12 14:28:27.874 INFO [checkout] Order 60045 accepted in 106ms
+2026-05-12 14:28:31.777 INFO [checkout] Order 68211 accepted in 35ms
+2026-05-12 14:28:32.181 INFO [checkout] Order 48452 accepted in 142ms
+2026-05-12 14:28:34.129 INFO [checkout] Order 83199 accepted in 98ms
+2026-05-12 14:28:36.761 INFO [checkout] Order 60172 accepted in 38ms
+2026-05-12 14:28:37.547 INFO [catalog] GET /items/438 status 200 in 3ms
+2026-05-12 14:28:40.352 INFO [checkout] Order 56572 accepted in 122ms
+2026-05-12 14:28:42.850 INFO [checkout] Order 29394 accepted in 111ms
+2026-05-12 14:28:46.072 INFO [catalog] GET /items/91 status 200 in 17ms
+2026-05-12 14:28:52.407 INFO [checkout] Order 54416 accepted in 155ms
+2026-05-12 14:28:57.197 INFO [catalog] GET /items/704 status 200 in 15ms
+2026-05-12 14:28:58.075 INFO [checkout] Order 71988 accepted in 67ms
+2026-05-12 14:29:00.500 DEBUG [db-pool] Pool stats active=4 idle=12 waiting=0
+2026-05-12 14:29:00.621 INFO [checkout] Order 23833 accepted in 121ms
+2026-05-12 14:29:01.117 INFO [checkout] Order 55022 accepted in 39ms
+2026-05-12 14:29:02.363 INFO [checkout] Order 96169 accepted in 86ms
+2026-05-12 14:29:06.988 INFO [checkout] Order 31910 accepted in 137ms
+2026-05-12 14:29:09.797 INFO [checkout] Order 55789 accepted in 62ms
+2026-05-12 14:29:14.093 INFO [checkout] Order 54983 accepted in 140ms
+2026-05-12 14:29:17.301 INFO [checkout] Order 34689 accepted in 130ms
+2026-05-12 14:29:18.305 INFO [checkout] Order 60772 accepted in 145ms
+2026-05-12 14:29:22.057 INFO [checkout] Order 41130 accepted in 94ms
+2026-05-12 14:29:25.000 INFO [deployer] Configuration loaded for checkout: revision 118, db.pool.max changed from 20 to 5
+2026-05-12 14:29:25.018 INFO [checkout] Order 63741 accepted in 45ms
+2026-05-12 14:29:29.357 INFO [checkout] Order 82517 accepted in 55ms
+2026-05-12 14:29:33.001 INFO [checkout] Order 48553 accepted in 79ms
+2026-05-12 14:29:33.887 WARN [catalog] Slow image fetch for item 208: 1484ms
+2026-05-12 14:29:35.449 INFO [checkout] Order 69331 accepted in 134ms
+2026-05-12 14:29:43.610 INFO [checkout] Order 78880 accepted in 73ms
+2026-05-12 14:29:44.895 INFO [checkout] Order 66627 accepted in 99ms
+2026-05-12 14:29:48.857 INFO [checkout] Order 77107 accepted in 109ms
+2026-05-12 14:29:50.313 INFO [checkout] Order 52559 accepted in 118ms
+2026-05-12 14:29:50.978 INFO [catalog] GET /items/127 status 200 in 35ms
+2026-05-12 14:29:58.370 INFO [checkout] Order 98894 accepted in 145ms
+2026-05-12 14:29:58.479 INFO [catalog] GET /items/135 status 200 in 36ms
+2026-05-12 14:29:59.690 INFO [checkout] Order 43853 accepted in 35ms
+2026-05-12 14:30:00.500 DEBUG [db-pool] Pool stats active=6 idle=11 waiting=0
+2026-05-12 14:30:06.997 INFO [checkout] Order 30913 accepted in 153ms
+2026-05-12 14:30:09.774 INFO [catalog] GET /items/281 status 200 in 3ms
+2026-05-12 14:30:11.497 INFO [catalog] GET /items/497 status 200 in 20ms
+2026-05-12 14:30:13.057 INFO [checkout] Order 82207 accepted in 149ms
+2026-05-12 14:30:14.008 INFO [catalog] GET /items/233 status 200 in 7ms
+2026-05-12 14:30:14.090 INFO [checkout] Order 76327 accepted in 60ms
+2026-05-12 14:30:15.366 INFO [checkout] Order 73767 accepted in 142ms
+2026-05-12 14:30:17.443 INFO [checkout] Order 84304 accepted in 145ms
+2026-05-12 14:30:17.671 INFO [catalog] GET /items/507 status 200 in 32ms
+2026-05-12 14:30:18.422 INFO [checkout] Order 33040 accepted in 53ms
+2026-05-12 14:30:18.884 INFO [catalog] GET /items/504 status 200 in 10ms
+2026-05-12 14:30:19.450 INFO [catalog] GET /items/734 status 200 in 38ms
+2026-05-12 14:30:19.962 INFO [checkout] Order 29997 accepted in 133ms
+2026-05-12 14:30:22.526 INFO [checkout] Order 61652 accepted in 91ms
+2026-05-12 14:30:23.970 INFO [checkout] Order 32142 accepted in 38ms
+2026-05-12 14:30:25.360 INFO [checkout] Order 23254 accepted in 50ms
+2026-05-12 14:30:27.839 INFO [checkout] Order 65604 accepted in 150ms
+2026-05-12 14:30:28.389 INFO [checkout] Order 23415 accepted in 38ms
+2026-05-12 14:30:30.250 INFO [catalog] GET /items/227 status 200 in 9ms
+2026-05-12 14:30:40.229 INFO [checkout] Order 97738 accepted in 110ms
+2026-05-12 14:30:45.890 INFO [checkout] Order 97916 accepted in 93ms
+2026-05-12 14:30:52.864 INFO [checkout] Order 55725 accepted in 133ms
+2026-05-12 14:30:53.590 INFO [checkout] Order 90565 accepted in 147ms
+2026-05-12 14:30:53.628 INFO [catalog] GET /items/544 status 200 in 29ms
+2026-05-12 14:30:55.368 INFO [checkout] Order 33268 accepted in 146ms
+2026-05-12 14:30:56.677 INFO [checkout] Order 54120 accepted in 130ms
+2026-05-12 14:30:58.041 INFO [checkout] Order 95712 accepted in 103ms
+2026-05-12 14:30:59.835 INFO [checkout] Order 99849 accepted in 132ms
+2026-05-12 14:31:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=34
+2026-05-12 14:31:01.300 ERROR [checkout] Order 18813 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:01.746 INFO [catalog] GET /items/552 status 200 in 35ms
+2026-05-12 14:31:04.024 INFO [checkout] Order 79715 accepted in 66ms
+2026-05-12 14:31:05.698 INFO [checkout] Order 57649 accepted in 106ms
+2026-05-12 14:31:07.621 INFO [checkout] Order 88359 accepted in 151ms
+2026-05-12 14:31:09.044 INFO [checkout] Order 68124 accepted in 138ms
+2026-05-12 14:31:10.418 INFO [checkout] Order 29918 accepted in 67ms
+2026-05-12 14:31:12.300 ERROR [checkout] Order 86323 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:13.344 INFO [checkout] Order 18289 accepted in 89ms
+2026-05-12 14:31:14.190 INFO [catalog] GET /items/561 status 200 in 33ms
+2026-05-12 14:31:14.349 INFO [checkout] Order 14561 accepted in 74ms
+2026-05-12 14:31:14.987 WARN [catalog] Slow image fetch for item 5: 1467ms
+2026-05-12 14:31:15.784 INFO [checkout] Order 85619 accepted in 102ms
+2026-05-12 14:31:16.300 ERROR [checkout] Order 59300 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:19.768 INFO [catalog] GET /items/862 status 200 in 8ms
+2026-05-12 14:31:20.951 INFO [checkout] Order 89885 accepted in 57ms
+2026-05-12 14:31:23.607 INFO [catalog] GET /items/831 status 200 in 26ms
+2026-05-12 14:31:24.648 WARN [catalog] Slow image fetch for item 550: 1647ms
+2026-05-12 14:31:29.300 ERROR [checkout] Order 99950 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:30.300 ERROR [checkout] Order 69480 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:34.777 INFO [checkout] Order 74138 accepted in 48ms
+2026-05-12 14:31:35.300 ERROR [checkout] Order 77679 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:35.569 INFO [checkout] Order 11161 accepted in 156ms
+2026-05-12 14:31:37.543 INFO [checkout] Order 99224 accepted in 117ms
+2026-05-12 14:31:38.300 ERROR [checkout] Order 75038 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:39.057 INFO [checkout] Order 69313 accepted in 138ms
+2026-05-12 14:31:46.300 ERROR [checkout] Order 85332 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:48.223 INFO [checkout] Order 50224 accepted in 92ms
+2026-05-12 14:31:48.300 ERROR [checkout] Order 44939 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:52.300 ERROR [checkout] Order 81645 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:54.368 INFO [checkout] Order 99001 accepted in 150ms
+2026-05-12 14:31:55.250 INFO [checkout] Order 97645 accepted in 147ms
+2026-05-12 14:31:56.230 INFO [checkout] Order 21208 accepted in 84ms
+2026-05-12 14:31:57.300 ERROR [checkout] Order 81958 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:57.781 INFO [catalog] GET /items/806 status 200 in 5ms
+2026-05-12 14:31:58.300 ERROR [checkout] Order 16211 failed: could not get a database connection within 3000ms
+2026-05-12 14:31:58.719 INFO [catalog] GET /items/847 status 200 in 19ms
+2026-05-12 14:31:59.446 INFO [checkout] Order 93940 accepted in 61ms
+2026-05-12 14:32:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=31
+2026-05-12 14:32:01.771 INFO [checkout] Order 64479 accepted in 154ms
+2026-05-12 14:32:03.443 INFO [checkout] Order 27241 accepted in 36ms
+2026-05-12 14:32:04.526 INFO [checkout] Order 87325 accepted in 137ms
+2026-05-12 14:32:07.698 INFO [catalog] GET /items/321 status 200 in 26ms
+2026-05-12 14:32:09.021 INFO [catalog] GET /items/13 status 200 in 27ms
+2026-05-12 14:32:10.942 INFO [checkout] Order 16755 accepted in 111ms
+2026-05-12 14:32:11.372 INFO [checkout] Order 11410 accepted in 53ms
+2026-05-12 14:32:15.300 ERROR [checkout] Order 91955 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:16.175 WARN [catalog] Slow image fetch for item 33: 1547ms
+2026-05-12 14:32:16.591 INFO [checkout] Order 64960 accepted in 64ms
+2026-05-12 14:32:18.068 INFO [catalog] GET /items/387 status 200 in 10ms
+2026-05-12 14:32:19.175 INFO [checkout] Order 24687 accepted in 53ms
+2026-05-12 14:32:20.074 INFO [checkout] Order 26379 accepted in 133ms
+2026-05-12 14:32:23.300 ERROR [checkout] Order 85333 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:24.300 ERROR [checkout] Order 85032 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:27.300 ERROR [checkout] Order 29904 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:28.864 INFO [catalog] GET /items/406 status 200 in 33ms
+2026-05-12 14:32:29.335 INFO [catalog] GET /items/145 status 200 in 6ms
+2026-05-12 14:32:29.959 INFO [checkout] Order 40536 accepted in 48ms
+2026-05-12 14:32:30.300 ERROR [checkout] Order 91638 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:30.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:32:30.604 INFO [checkout] Order 91911 accepted in 84ms
+2026-05-12 14:32:31.300 ERROR [checkout] Order 43529 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:33.300 ERROR [checkout] Order 29472 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:35.461 INFO [catalog] GET /items/232 status 200 in 35ms
+2026-05-12 14:32:37.996 INFO [catalog] GET /items/899 status 200 in 18ms
+2026-05-12 14:32:38.300 ERROR [checkout] Order 16444 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:38.810 INFO [checkout] Order 45302 accepted in 127ms
+2026-05-12 14:32:39.300 ERROR [checkout] Order 11429 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:40.300 ERROR [checkout] Order 55282 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:40.840 INFO [checkout] Order 53295 accepted in 134ms
+2026-05-12 14:32:41.300 ERROR [checkout] Order 79583 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:41.749 INFO [checkout] Order 62042 accepted in 89ms
+2026-05-12 14:32:42.300 ERROR [checkout] Order 23940 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:43.623 INFO [checkout] Order 68071 accepted in 95ms
+2026-05-12 14:32:44.300 ERROR [checkout] Order 89615 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:45.478 INFO [catalog] GET /items/136 status 200 in 36ms
+2026-05-12 14:32:46.300 ERROR [checkout] Order 56284 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:47.300 ERROR [checkout] Order 68325 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:47.579 INFO [checkout] Order 28759 accepted in 65ms
+2026-05-12 14:32:52.300 ERROR [checkout] Order 45660 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:53.300 ERROR [checkout] Order 18063 failed: could not get a database connection within 3000ms
+2026-05-12 14:32:59.300 ERROR [checkout] Order 89629 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:00.300 ERROR [checkout] Order 43230 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=21
+2026-05-12 14:33:01.300 ERROR [checkout] Order 65771 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:02.540 WARN [catalog] Slow image fetch for item 388: 1693ms
+2026-05-12 14:33:03.300 ERROR [checkout] Order 78801 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:05.491 INFO [checkout] Order 45755 accepted in 139ms
+2026-05-12 14:33:05.669 INFO [catalog] GET /items/408 status 200 in 27ms
+2026-05-12 14:33:06.300 ERROR [checkout] Order 22495 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:07.812 INFO [catalog] GET /items/61 status 200 in 7ms
+2026-05-12 14:33:08.747 INFO [checkout] Order 60735 accepted in 41ms
+2026-05-12 14:33:09.464 INFO [checkout] Order 26648 accepted in 107ms
+2026-05-12 14:33:11.300 ERROR [checkout] Order 97479 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:11.368 INFO [checkout] Order 57646 accepted in 56ms
+2026-05-12 14:33:12.300 ERROR [checkout] Order 22802 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:12.731 INFO [catalog] GET /items/114 status 200 in 29ms
+2026-05-12 14:33:13.300 ERROR [checkout] Order 27490 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:16.300 ERROR [checkout] Order 66146 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:16.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:33:20.300 ERROR [checkout] Order 25534 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:24.107 INFO [checkout] Order 68833 accepted in 145ms
+2026-05-12 14:33:24.300 ERROR [checkout] Order 23241 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:24.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:33:25.300 ERROR [checkout] Order 58309 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:25.978 INFO [checkout] Order 65171 accepted in 141ms
+2026-05-12 14:33:26.158 INFO [catalog] GET /items/423 status 200 in 24ms
+2026-05-12 14:33:26.300 ERROR [checkout] Order 44019 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:26.392 INFO [checkout] Order 80763 accepted in 85ms
+2026-05-12 14:33:27.300 ERROR [checkout] Order 12235 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:28.300 ERROR [checkout] Order 63118 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:28.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:33:31.300 ERROR [checkout] Order 59315 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:31.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:33:34.300 ERROR [checkout] Order 17379 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:34.700 INFO [checkout] Order 63280 accepted in 133ms
+2026-05-12 14:33:37.850 INFO [checkout] Order 99731 accepted in 70ms
+2026-05-12 14:33:39.347 INFO [checkout] Order 26557 accepted in 50ms
+2026-05-12 14:33:40.300 ERROR [checkout] Order 54744 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:42.300 ERROR [checkout] Order 94046 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:43.300 ERROR [checkout] Order 14366 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:43.535 INFO [catalog] GET /items/818 status 200 in 16ms
+2026-05-12 14:33:44.460 INFO [checkout] Order 73942 accepted in 159ms
+2026-05-12 14:33:45.754 INFO [checkout] Order 18966 accepted in 160ms
+2026-05-12 14:33:46.300 ERROR [checkout] Order 27668 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:46.653 INFO [catalog] GET /items/14 status 200 in 3ms
+2026-05-12 14:33:49.169 INFO [checkout] Order 77136 accepted in 107ms
+2026-05-12 14:33:49.300 ERROR [checkout] Order 43176 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:50.300 ERROR [checkout] Order 91231 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:50.870 INFO [checkout] Order 89442 accepted in 49ms
+2026-05-12 14:33:51.300 ERROR [checkout] Order 13624 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:52.784 INFO [checkout] Order 49046 accepted in 88ms
+2026-05-12 14:33:53.184 INFO [catalog] GET /items/611 status 200 in 4ms
+2026-05-12 14:33:53.791 INFO [checkout] Order 14170 accepted in 50ms
+2026-05-12 14:33:54.309 INFO [checkout] Order 31926 accepted in 75ms
+2026-05-12 14:33:55.300 ERROR [checkout] Order 44811 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:55.864 INFO [catalog] GET /items/779 status 200 in 38ms
+2026-05-12 14:33:56.518 INFO [catalog] GET /items/781 status 200 in 22ms
+2026-05-12 14:33:57.300 ERROR [checkout] Order 41610 failed: could not get a database connection within 3000ms
+2026-05-12 14:33:57.976 WARN [catalog] Slow image fetch for item 275: 1205ms
+2026-05-12 14:33:59.639 INFO [checkout] Order 42735 accepted in 138ms
+2026-05-12 14:33:59.958 INFO [catalog] GET /items/3 status 200 in 37ms
+2026-05-12 14:34:00.300 ERROR [checkout] Order 11820 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:00.314 INFO [checkout] Order 92745 accepted in 124ms
+2026-05-12 14:34:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=70
+2026-05-12 14:34:01.094 INFO [checkout] Order 87708 accepted in 59ms
+2026-05-12 14:34:03.141 INFO [checkout] Order 90764 accepted in 39ms
+2026-05-12 14:34:03.300 ERROR [checkout] Order 34638 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:04.300 ERROR [checkout] Order 54547 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:06.300 ERROR [checkout] Order 48834 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:07.300 ERROR [checkout] Order 92563 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:08.300 ERROR [checkout] Order 72927 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:08.491 INFO [checkout] Order 91477 accepted in 47ms
+2026-05-12 14:34:11.008 INFO [checkout] Order 74006 accepted in 104ms
+2026-05-12 14:34:13.300 ERROR [checkout] Order 34950 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:13.890 INFO [checkout] Order 69913 accepted in 56ms
+2026-05-12 14:34:14.019 INFO [checkout] Order 26208 accepted in 160ms
+2026-05-12 14:34:14.257 INFO [catalog] GET /items/340 status 200 in 6ms
+2026-05-12 14:34:15.300 ERROR [checkout] Order 37101 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:18.198 INFO [checkout] Order 97005 accepted in 147ms
+2026-05-12 14:34:19.300 ERROR [checkout] Order 11037 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:19.780 INFO [catalog] GET /items/160 status 200 in 8ms
+2026-05-12 14:34:20.300 ERROR [checkout] Order 93463 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:23.300 ERROR [checkout] Order 75452 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:24.300 ERROR [checkout] Order 98175 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:24.424 INFO [checkout] Order 90610 accepted in 136ms
+2026-05-12 14:34:25.916 INFO [checkout] Order 91695 accepted in 124ms
+2026-05-12 14:34:26.130 INFO [checkout] Order 29349 accepted in 76ms
+2026-05-12 14:34:26.392 INFO [catalog] GET /items/330 status 200 in 26ms
+2026-05-12 14:34:28.300 ERROR [checkout] Order 32049 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:31.300 ERROR [checkout] Order 73437 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:33.300 ERROR [checkout] Order 62099 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:33.660 INFO [catalog] GET /items/300 status 200 in 16ms
+2026-05-12 14:34:34.487 INFO [checkout] Order 51771 accepted in 80ms
+2026-05-12 14:34:35.300 ERROR [checkout] Order 37071 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:37.300 ERROR [checkout] Order 51536 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:37.997 INFO [catalog] GET /items/334 status 200 in 36ms
+2026-05-12 14:34:38.300 ERROR [checkout] Order 36527 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:38.420 INFO [checkout] Order 91667 accepted in 112ms
+2026-05-12 14:34:40.300 ERROR [checkout] Order 96296 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:42.300 ERROR [checkout] Order 30744 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:44.300 ERROR [checkout] Order 31493 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:44.876 INFO [checkout] Order 23594 accepted in 109ms
+2026-05-12 14:34:45.972 INFO [checkout] Order 47071 accepted in 70ms
+2026-05-12 14:34:48.300 ERROR [checkout] Order 23958 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:49.636 INFO [checkout] Order 35179 accepted in 112ms
+2026-05-12 14:34:50.300 ERROR [checkout] Order 34176 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:53.246 INFO [checkout] Order 29056 accepted in 71ms
+2026-05-12 14:34:54.300 ERROR [checkout] Order 45669 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:55.222 INFO [checkout] Order 54951 accepted in 129ms
+2026-05-12 14:34:56.790 INFO [checkout] Order 69142 accepted in 117ms
+2026-05-12 14:34:56.866 INFO [catalog] GET /items/645 status 200 in 16ms
+2026-05-12 14:34:58.300 ERROR [checkout] Order 35621 failed: could not get a database connection within 3000ms
+2026-05-12 14:34:59.949 INFO [checkout] Order 43269 accepted in 63ms
+2026-05-12 14:35:00.300 ERROR [checkout] Order 14540 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:00.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=70
+2026-05-12 14:35:01.362 INFO [checkout] Order 14812 accepted in 93ms
+2026-05-12 14:35:02.300 ERROR [checkout] Order 41919 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:02.602 INFO [checkout] Order 76074 accepted in 105ms
+2026-05-12 14:35:02.713 INFO [catalog] GET /items/873 status 200 in 9ms
+2026-05-12 14:35:03.051 INFO [checkout] Order 75004 accepted in 73ms
+2026-05-12 14:35:03.300 ERROR [checkout] Order 71713 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:05.300 ERROR [checkout] Order 40689 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:05.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:08.300 ERROR [checkout] Order 27384 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:09.300 ERROR [checkout] Order 89988 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:10.300 ERROR [checkout] Order 53855 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:10.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:10.660 INFO [checkout] Order 60896 accepted in 53ms
+2026-05-12 14:35:11.300 ERROR [checkout] Order 86885 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:11.447 INFO [checkout] Order 90521 accepted in 117ms
+2026-05-12 14:35:11.600 WARN [gateway] Circuit breaker opened for checkout after 31 failures
+2026-05-12 14:35:11.649 INFO [catalog] GET /items/692 status 200 in 16ms
+2026-05-12 14:35:12.300 ERROR [checkout] Order 85182 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:12.685 INFO [checkout] Order 86507 accepted in 98ms
+2026-05-12 14:35:14.300 ERROR [checkout] Order 26148 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:14.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:15.300 ERROR [checkout] Order 80834 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:16.028 INFO [checkout] Order 56825 accepted in 148ms
+2026-05-12 14:35:16.300 ERROR [checkout] Order 25948 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:16.464 INFO [catalog] GET /items/168 status 200 in 17ms
+2026-05-12 14:35:17.271 INFO [checkout] Order 98542 accepted in 71ms
+2026-05-12 14:35:18.300 ERROR [checkout] Order 81605 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:20.300 ERROR [checkout] Order 29409 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:22.300 ERROR [checkout] Order 40192 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:23.513 INFO [checkout] Order 92351 accepted in 104ms
+2026-05-12 14:35:24.300 ERROR [checkout] Order 65956 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:24.960 INFO [checkout] Order 57399 accepted in 70ms
+2026-05-12 14:35:26.066 INFO [catalog] GET /items/747 status 200 in 3ms
+2026-05-12 14:35:28.300 ERROR [checkout] Order 85360 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:29.010 INFO [checkout] Order 23858 accepted in 91ms
+2026-05-12 14:35:30.300 ERROR [checkout] Order 99096 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:32.300 ERROR [checkout] Order 42028 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:32.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:35.300 ERROR [checkout] Order 27170 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:36.095 INFO [checkout] Order 84166 accepted in 152ms
+2026-05-12 14:35:36.300 ERROR [checkout] Order 24968 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:37.242 INFO [catalog] GET /items/734 status 200 in 4ms
+2026-05-12 14:35:37.711 INFO [checkout] Order 65215 accepted in 74ms
+2026-05-12 14:35:38.300 ERROR [checkout] Order 60235 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:38.549 INFO [checkout] Order 96396 accepted in 88ms
+2026-05-12 14:35:39.305 INFO [checkout] Order 25721 accepted in 117ms
+2026-05-12 14:35:40.524 INFO [catalog] GET /items/617 status 200 in 31ms
+2026-05-12 14:35:40.590 INFO [checkout] Order 17154 accepted in 132ms
+2026-05-12 14:35:41.300 ERROR [checkout] Order 29851 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:41.398 INFO [checkout] Order 67291 accepted in 114ms
+2026-05-12 14:35:42.300 ERROR [checkout] Order 94488 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:43.819 INFO [checkout] Order 84293 accepted in 52ms
+2026-05-12 14:35:44.300 ERROR [checkout] Order 24038 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:45.300 ERROR [checkout] Order 67127 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:46.300 ERROR [checkout] Order 81576 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:47.300 ERROR [checkout] Order 74725 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:48.300 ERROR [checkout] Order 13933 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:49.600 WARN [gateway] Circuit breaker opened for checkout after 36 failures
+2026-05-12 14:35:51.204 INFO [checkout] Order 87425 accepted in 91ms
+2026-05-12 14:35:51.300 ERROR [checkout] Order 80500 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:51.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:35:52.300 ERROR [checkout] Order 38212 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:52.600 WARN [gateway] Circuit breaker opened for checkout after 20 failures
+2026-05-12 14:35:53.337 INFO [checkout] Order 64545 accepted in 118ms
+2026-05-12 14:35:54.300 ERROR [checkout] Order 99925 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:55.300 ERROR [checkout] Order 16452 failed: could not get a database connection within 3000ms
+2026-05-12 14:35:57.300 ERROR [checkout] Order 55499 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:00.300 ERROR [checkout] Order 32098 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=57
+2026-05-12 14:36:01.300 ERROR [checkout] Order 50193 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:02.300 ERROR [checkout] Order 26214 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:02.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:03.300 ERROR [checkout] Order 54704 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:04.333 INFO [checkout] Order 71320 accepted in 99ms
+2026-05-12 14:36:05.125 INFO [catalog] GET /items/15 status 200 in 33ms
+2026-05-12 14:36:05.300 ERROR [checkout] Order 81888 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:06.843 INFO [checkout] Order 40740 accepted in 105ms
+2026-05-12 14:36:07.780 INFO [checkout] Order 92295 accepted in 94ms
+2026-05-12 14:36:08.222 INFO [checkout] Order 15845 accepted in 108ms
+2026-05-12 14:36:08.300 ERROR [checkout] Order 24899 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:08.961 INFO [catalog] GET /items/298 status 200 in 4ms
+2026-05-12 14:36:09.300 ERROR [checkout] Order 90876 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:09.383 INFO [catalog] GET /items/43 status 200 in 29ms
+2026-05-12 14:36:10.093 INFO [catalog] GET /items/116 status 200 in 36ms
+2026-05-12 14:36:10.300 ERROR [checkout] Order 66246 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:11.300 ERROR [checkout] Order 34058 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:12.300 ERROR [checkout] Order 47601 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:12.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:13.234 INFO [checkout] Order 37243 accepted in 85ms
+2026-05-12 14:36:14.300 ERROR [checkout] Order 40150 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:14.600 WARN [gateway] Circuit breaker opened for checkout after 39 failures
+2026-05-12 14:36:15.088 INFO [checkout] Order 54354 accepted in 151ms
+2026-05-12 14:36:15.300 ERROR [checkout] Order 59636 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:16.066 INFO [checkout] Order 50548 accepted in 38ms
+2026-05-12 14:36:16.300 ERROR [checkout] Order 59802 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:16.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:18.300 ERROR [checkout] Order 75629 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:18.600 WARN [gateway] Circuit breaker opened for checkout after 40 failures
+2026-05-12 14:36:19.346 INFO [checkout] Order 16945 accepted in 115ms
+2026-05-12 14:36:21.300 ERROR [checkout] Order 17622 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:23.300 ERROR [checkout] Order 35507 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:23.389 INFO [checkout] Order 56649 accepted in 160ms
+2026-05-12 14:36:23.861 INFO [catalog] GET /items/440 status 200 in 26ms
+2026-05-12 14:36:24.300 ERROR [checkout] Order 50778 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:26.124 INFO [checkout] Order 46259 accepted in 154ms
+2026-05-12 14:36:26.300 ERROR [checkout] Order 11189 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:27.600 WARN [gateway] Circuit breaker opened for checkout after 39 failures
+2026-05-12 14:36:28.134 INFO [catalog] GET /items/688 status 200 in 18ms
+2026-05-12 14:36:28.300 ERROR [checkout] Order 79728 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:30.300 ERROR [checkout] Order 51375 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:31.300 ERROR [checkout] Order 20960 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:33.300 ERROR [checkout] Order 15890 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:34.600 WARN [gateway] Circuit breaker opened for checkout after 40 failures
+2026-05-12 14:36:35.600 WARN [gateway] Circuit breaker opened for checkout after 21 failures
+2026-05-12 14:36:36.300 ERROR [checkout] Order 54594 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:36.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:37.300 ERROR [checkout] Order 87029 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:37.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:38.300 ERROR [checkout] Order 18214 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:40.300 ERROR [checkout] Order 82358 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:41.284 INFO [checkout] Order 32514 accepted in 140ms
+2026-05-12 14:36:41.300 ERROR [checkout] Order 43947 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:42.300 ERROR [checkout] Order 87439 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:44.300 ERROR [checkout] Order 18672 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:44.715 INFO [catalog] GET /items/171 status 200 in 13ms
+2026-05-12 14:36:45.300 ERROR [checkout] Order 76880 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:47.300 ERROR [checkout] Order 50916 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:47.723 INFO [catalog] GET /items/508 status 200 in 12ms
+2026-05-12 14:36:48.300 ERROR [checkout] Order 17335 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:49.300 ERROR [checkout] Order 21279 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:50.300 ERROR [checkout] Order 15082 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:52.300 ERROR [checkout] Order 84123 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:52.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:36:52.895 INFO [catalog] GET /items/757 status 200 in 21ms
+2026-05-12 14:36:53.525 INFO [checkout] Order 49756 accepted in 56ms
+2026-05-12 14:36:54.300 ERROR [checkout] Order 36727 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:54.616 INFO [checkout] Order 21170 accepted in 100ms
+2026-05-12 14:36:56.300 ERROR [checkout] Order 24647 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:57.300 ERROR [checkout] Order 13483 failed: could not get a database connection within 3000ms
+2026-05-12 14:36:58.599 INFO [catalog] GET /items/270 status 200 in 31ms
+2026-05-12 14:36:58.600 WARN [gateway] Circuit breaker opened for checkout after 21 failures
+2026-05-12 14:36:59.300 ERROR [checkout] Order 19804 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=33
+2026-05-12 14:37:00.899 INFO [checkout] Order 62805 accepted in 156ms
+2026-05-12 14:37:01.300 ERROR [checkout] Order 15233 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:01.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:37:01.999 INFO [catalog] GET /items/272 status 200 in 28ms
+2026-05-12 14:37:03.300 ERROR [checkout] Order 95371 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:03.621 INFO [checkout] Order 73081 accepted in 60ms
+2026-05-12 14:37:04.300 ERROR [checkout] Order 51334 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:04.387 INFO [catalog] GET /items/196 status 200 in 9ms
+2026-05-12 14:37:05.300 ERROR [checkout] Order 59775 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:07.605 INFO [checkout] Order 97718 accepted in 67ms
+2026-05-12 14:37:09.300 ERROR [checkout] Order 56627 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:09.716 INFO [checkout] Order 32532 accepted in 69ms
+2026-05-12 14:37:10.662 INFO [checkout] Order 41432 accepted in 91ms
+2026-05-12 14:37:11.300 ERROR [checkout] Order 98196 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:11.631 INFO [checkout] Order 45139 accepted in 44ms
+2026-05-12 14:37:12.342 WARN [catalog] Slow image fetch for item 801: 1502ms
+2026-05-12 14:37:12.600 WARN [gateway] Circuit breaker opened for checkout after 32 failures
+2026-05-12 14:37:13.686 INFO [checkout] Order 38302 accepted in 46ms
+2026-05-12 14:37:15.300 ERROR [checkout] Order 38041 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:16.666 INFO [catalog] GET /items/55 status 200 in 26ms
+2026-05-12 14:37:17.300 ERROR [checkout] Order 58338 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:17.335 INFO [checkout] Order 52907 accepted in 44ms
+2026-05-12 14:37:18.001 WARN [catalog] Slow image fetch for item 305: 951ms
+2026-05-12 14:37:18.161 INFO [catalog] GET /items/609 status 200 in 4ms
+2026-05-12 14:37:19.300 ERROR [checkout] Order 49549 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:19.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:37:20.300 ERROR [checkout] Order 18688 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:21.148 INFO [checkout] Order 37328 accepted in 55ms
+2026-05-12 14:37:21.300 ERROR [checkout] Order 29252 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:23.300 ERROR [checkout] Order 44812 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:24.123 INFO [catalog] GET /items/279 status 200 in 31ms
+2026-05-12 14:37:24.974 INFO [checkout] Order 17438 accepted in 60ms
+2026-05-12 14:37:25.300 ERROR [checkout] Order 61178 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:25.451 INFO [checkout] Order 70977 accepted in 46ms
+2026-05-12 14:37:26.173 INFO [catalog] GET /items/264 status 200 in 4ms
+2026-05-12 14:37:26.300 ERROR [checkout] Order 90929 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:27.300 ERROR [checkout] Order 43117 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:27.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:37:28.300 ERROR [checkout] Order 49579 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:29.064 INFO [catalog] GET /items/441 status 200 in 35ms
+2026-05-12 14:37:30.300 ERROR [checkout] Order 26390 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:30.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:37:31.300 ERROR [checkout] Order 26248 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:31.912 INFO [checkout] Order 66608 accepted in 120ms
+2026-05-12 14:37:34.724 INFO [checkout] Order 14894 accepted in 43ms
+2026-05-12 14:37:37.533 INFO [catalog] GET /items/682 status 200 in 10ms
+2026-05-12 14:37:38.300 ERROR [checkout] Order 84411 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:38.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:37:38.778 INFO [checkout] Order 46545 accepted in 116ms
+2026-05-12 14:37:39.300 ERROR [checkout] Order 13814 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:39.365 INFO [checkout] Order 12818 accepted in 93ms
+2026-05-12 14:37:40.300 ERROR [checkout] Order 51614 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:41.300 ERROR [checkout] Order 93229 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:41.907 INFO [checkout] Order 16434 accepted in 118ms
+2026-05-12 14:37:43.300 ERROR [checkout] Order 50279 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:44.465 INFO [checkout] Order 15862 accepted in 137ms
+2026-05-12 14:37:46.300 ERROR [checkout] Order 33987 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:46.600 WARN [gateway] Circuit breaker opened for checkout after 25 failures
+2026-05-12 14:37:46.814 INFO [catalog] GET /items/818 status 200 in 11ms
+2026-05-12 14:37:47.300 ERROR [checkout] Order 60425 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:48.300 ERROR [checkout] Order 81333 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:51.374 INFO [checkout] Order 16444 accepted in 121ms
+2026-05-12 14:37:53.300 ERROR [checkout] Order 90804 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:54.300 ERROR [checkout] Order 47852 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:54.806 INFO [checkout] Order 84435 accepted in 136ms
+2026-05-12 14:37:55.300 ERROR [checkout] Order 32024 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:56.300 ERROR [checkout] Order 94755 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:57.300 ERROR [checkout] Order 11319 failed: could not get a database connection within 3000ms
+2026-05-12 14:37:57.396 INFO [checkout] Order 82723 accepted in 152ms
+2026-05-12 14:37:58.300 ERROR [checkout] Order 99650 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:00.300 ERROR [checkout] Order 42404 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=65
+2026-05-12 14:38:00.568 INFO [catalog] GET /items/696 status 200 in 29ms
+2026-05-12 14:38:01.300 ERROR [checkout] Order 41635 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:02.788 INFO [checkout] Order 20520 accepted in 70ms
+2026-05-12 14:38:03.300 ERROR [checkout] Order 10948 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:04.300 ERROR [checkout] Order 77411 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:05.600 WARN [gateway] Circuit breaker opened for checkout after 26 failures
+2026-05-12 14:38:06.761 INFO [catalog] GET /items/725 status 200 in 31ms
+2026-05-12 14:38:07.856 INFO [checkout] Order 34573 accepted in 77ms
+2026-05-12 14:38:07.882 INFO [catalog] GET /items/720 status 200 in 24ms
+2026-05-12 14:38:08.300 ERROR [checkout] Order 38365 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:08.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:38:09.772 INFO [checkout] Order 26867 accepted in 98ms
+2026-05-12 14:38:11.313 INFO [checkout] Order 70703 accepted in 38ms
+2026-05-12 14:38:12.300 ERROR [checkout] Order 55675 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:13.405 INFO [checkout] Order 32508 accepted in 67ms
+2026-05-12 14:38:17.470 INFO [checkout] Order 12426 accepted in 125ms
+2026-05-12 14:38:18.300 ERROR [checkout] Order 52018 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:19.411 INFO [checkout] Order 43023 accepted in 98ms
+2026-05-12 14:38:20.300 ERROR [checkout] Order 23069 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:20.702 INFO [catalog] GET /items/570 status 200 in 33ms
+2026-05-12 14:38:22.300 ERROR [checkout] Order 27018 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:24.300 ERROR [checkout] Order 41189 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:24.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:38:26.214 INFO [catalog] GET /items/154 status 200 in 21ms
+2026-05-12 14:38:26.300 ERROR [checkout] Order 25955 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:28.300 ERROR [checkout] Order 61103 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:29.951 INFO [catalog] GET /items/583 status 200 in 17ms
+2026-05-12 14:38:31.300 ERROR [checkout] Order 85362 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:31.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:38:33.300 ERROR [checkout] Order 11889 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:33.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:38:37.683 INFO [checkout] Order 64639 accepted in 104ms
+2026-05-12 14:38:38.230 INFO [catalog] GET /items/514 status 200 in 21ms
+2026-05-12 14:38:38.300 ERROR [checkout] Order 45384 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:39.300 ERROR [checkout] Order 57947 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:39.903 INFO [checkout] Order 24453 accepted in 40ms
+2026-05-12 14:38:40.830 INFO [checkout] Order 88982 accepted in 130ms
+2026-05-12 14:38:42.064 INFO [catalog] GET /items/851 status 200 in 18ms
+2026-05-12 14:38:42.300 ERROR [checkout] Order 86398 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:42.548 INFO [checkout] Order 96020 accepted in 82ms
+2026-05-12 14:38:44.300 ERROR [checkout] Order 94993 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:44.717 INFO [checkout] Order 56301 accepted in 134ms
+2026-05-12 14:38:45.230 INFO [checkout] Order 88153 accepted in 120ms
+2026-05-12 14:38:45.300 ERROR [checkout] Order 88058 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:47.300 ERROR [checkout] Order 18879 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:48.146 INFO [checkout] Order 41815 accepted in 61ms
+2026-05-12 14:38:52.300 ERROR [checkout] Order 18095 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:52.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:38:52.481 INFO [checkout] Order 12936 accepted in 140ms
+2026-05-12 14:38:54.300 ERROR [checkout] Order 23364 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:55.497 INFO [checkout] Order 96203 accepted in 88ms
+2026-05-12 14:38:56.024 INFO [checkout] Order 87394 accepted in 80ms
+2026-05-12 14:38:56.300 ERROR [checkout] Order 43160 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:57.314 INFO [checkout] Order 37166 accepted in 71ms
+2026-05-12 14:38:58.300 ERROR [checkout] Order 80797 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:58.430 INFO [catalog] GET /items/627 status 200 in 31ms
+2026-05-12 14:38:59.300 ERROR [checkout] Order 55468 failed: could not get a database connection within 3000ms
+2026-05-12 14:38:59.993 INFO [catalog] GET /items/684 status 200 in 37ms
+2026-05-12 14:39:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=22
+2026-05-12 14:39:01.137 INFO [checkout] Order 81294 accepted in 41ms
+2026-05-12 14:39:01.300 ERROR [checkout] Order 85676 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:02.442 INFO [catalog] GET /items/623 status 200 in 34ms
+2026-05-12 14:39:02.950 INFO [checkout] Order 76231 accepted in 137ms
+2026-05-12 14:39:03.057 INFO [checkout] Order 10908 accepted in 101ms
+2026-05-12 14:39:04.300 ERROR [checkout] Order 18634 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:05.562 INFO [catalog] GET /items/800 status 200 in 10ms
+2026-05-12 14:39:06.020 INFO [checkout] Order 89208 accepted in 143ms
+2026-05-12 14:39:07.300 ERROR [checkout] Order 41118 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:09.300 ERROR [checkout] Order 11296 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:09.386 INFO [checkout] Order 24558 accepted in 151ms
+2026-05-12 14:39:10.300 ERROR [checkout] Order 54712 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:11.300 ERROR [checkout] Order 76336 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:11.444 INFO [catalog] GET /items/806 status 200 in 20ms
+2026-05-12 14:39:11.738 INFO [checkout] Order 75198 accepted in 122ms
+2026-05-12 14:39:13.300 ERROR [checkout] Order 84617 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:13.561 INFO [checkout] Order 83277 accepted in 127ms
+2026-05-12 14:39:14.300 ERROR [checkout] Order 22567 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:14.579 INFO [checkout] Order 43666 accepted in 128ms
+2026-05-12 14:39:15.300 ERROR [checkout] Order 99267 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:15.989 INFO [checkout] Order 85873 accepted in 102ms
+2026-05-12 14:39:16.300 ERROR [checkout] Order 70418 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:17.840 INFO [checkout] Order 63344 accepted in 56ms
+2026-05-12 14:39:18.300 ERROR [checkout] Order 48741 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:19.203 INFO [checkout] Order 53709 accepted in 93ms
+2026-05-12 14:39:19.300 ERROR [checkout] Order 51903 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:20.300 ERROR [checkout] Order 51303 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:20.889 INFO [checkout] Order 48612 accepted in 155ms
+2026-05-12 14:39:21.053 INFO [catalog] GET /items/455 status 200 in 38ms
+2026-05-12 14:39:21.300 ERROR [checkout] Order 60478 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:22.357 INFO [catalog] GET /items/173 status 200 in 18ms
+2026-05-12 14:39:27.844 INFO [checkout] Order 54072 accepted in 113ms
+2026-05-12 14:39:28.300 ERROR [checkout] Order 92188 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:28.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:39:29.282 INFO [catalog] GET /items/373 status 200 in 18ms
+2026-05-12 14:39:29.863 INFO [checkout] Order 62717 accepted in 119ms
+2026-05-12 14:39:30.300 ERROR [checkout] Order 24147 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:31.290 INFO [checkout] Order 14610 accepted in 123ms
+2026-05-12 14:39:33.300 ERROR [checkout] Order 57926 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:34.300 ERROR [checkout] Order 43196 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:35.300 ERROR [checkout] Order 56835 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:36.652 INFO [checkout] Order 83103 accepted in 158ms
+2026-05-12 14:39:37.541 INFO [checkout] Order 67504 accepted in 87ms
+2026-05-12 14:39:38.300 ERROR [checkout] Order 55224 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:38.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:39:39.212 INFO [catalog] GET /items/353 status 200 in 15ms
+2026-05-12 14:39:39.300 ERROR [checkout] Order 91748 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:40.893 INFO [catalog] GET /items/507 status 200 in 16ms
+2026-05-12 14:39:41.294 INFO [checkout] Order 85417 accepted in 74ms
+2026-05-12 14:39:41.300 ERROR [checkout] Order 24560 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:41.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:39:42.300 ERROR [checkout] Order 39212 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:42.547 INFO [checkout] Order 98342 accepted in 58ms
+2026-05-12 14:39:43.300 ERROR [checkout] Order 67569 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:43.597 INFO [checkout] Order 22133 accepted in 103ms
+2026-05-12 14:39:43.600 WARN [gateway] Circuit breaker opened for checkout after 20 failures
+2026-05-12 14:39:44.861 INFO [checkout] Order 35358 accepted in 72ms
+2026-05-12 14:39:45.600 WARN [gateway] Circuit breaker opened for checkout after 29 failures
+2026-05-12 14:39:46.300 ERROR [checkout] Order 84328 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:48.300 ERROR [checkout] Order 68324 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:48.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:39:48.600 WARN [gateway] Circuit breaker opened for checkout after 33 failures
+2026-05-12 14:39:49.600 WARN [gateway] Circuit breaker opened for checkout after 29 failures
+2026-05-12 14:39:50.300 ERROR [checkout] Order 20294 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:52.250 INFO [catalog] GET /items/325 status 200 in 30ms
+2026-05-12 14:39:54.300 ERROR [checkout] Order 35712 failed: could not get a database connection within 3000ms
+2026-05-12 14:39:54.853 INFO [catalog] GET /items/828 status 200 in 38ms
+2026-05-12 14:39:55.364 INFO [catalog] GET /items/237 status 200 in 31ms
+2026-05-12 14:39:58.300 ERROR [checkout] Order 39839 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:00.144 INFO [checkout] Order 16593 accepted in 83ms
+2026-05-12 14:40:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=22
+2026-05-12 14:40:01.300 ERROR [checkout] Order 40067 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:01.389 INFO [catalog] GET /items/883 status 200 in 15ms
+2026-05-12 14:40:01.940 INFO [checkout] Order 85170 accepted in 50ms
+2026-05-12 14:40:02.300 ERROR [checkout] Order 52646 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:03.300 ERROR [checkout] Order 15672 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:04.641 INFO [checkout] Order 33813 accepted in 60ms
+2026-05-12 14:40:08.012 INFO [checkout] Order 45826 accepted in 89ms
+2026-05-12 14:40:08.300 ERROR [checkout] Order 32385 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:09.300 ERROR [checkout] Order 15468 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:10.300 ERROR [checkout] Order 98693 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:14.248 INFO [checkout] Order 16366 accepted in 98ms
+2026-05-12 14:40:15.823 INFO [checkout] Order 26348 accepted in 105ms
+2026-05-12 14:40:17.300 ERROR [checkout] Order 38205 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:17.684 INFO [checkout] Order 57633 accepted in 143ms
+2026-05-12 14:40:18.300 ERROR [checkout] Order 70534 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:19.600 WARN [gateway] Circuit breaker opened for checkout after 34 failures
+2026-05-12 14:40:21.300 ERROR [checkout] Order 37086 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:21.501 INFO [checkout] Order 21405 accepted in 41ms
+2026-05-12 14:40:23.070 INFO [checkout] Order 12883 accepted in 77ms
+2026-05-12 14:40:23.634 INFO [catalog] GET /items/476 status 200 in 11ms
+2026-05-12 14:40:25.300 ERROR [checkout] Order 47684 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:25.634 INFO [checkout] Order 67861 accepted in 67ms
+2026-05-12 14:40:26.828 INFO [checkout] Order 57042 accepted in 138ms
+2026-05-12 14:40:27.300 ERROR [checkout] Order 50135 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:27.757 INFO [catalog] GET /items/872 status 200 in 18ms
+2026-05-12 14:40:29.159 INFO [catalog] GET /items/516 status 200 in 23ms
+2026-05-12 14:40:31.300 ERROR [checkout] Order 16167 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:31.735 INFO [checkout] Order 86331 accepted in 140ms
+2026-05-12 14:40:32.300 ERROR [checkout] Order 88336 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:33.300 ERROR [checkout] Order 75775 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:33.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:40:33.529 INFO [checkout] Order 28185 accepted in 120ms
+2026-05-12 14:40:35.168 INFO [checkout] Order 82900 accepted in 50ms
+2026-05-12 14:40:36.300 ERROR [checkout] Order 42193 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:37.300 ERROR [checkout] Order 43990 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:37.729 INFO [checkout] Order 95283 accepted in 126ms
+2026-05-12 14:40:38.300 ERROR [checkout] Order 41762 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:40.300 ERROR [checkout] Order 12073 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:40.374 INFO [checkout] Order 27065 accepted in 106ms
+2026-05-12 14:40:41.300 ERROR [checkout] Order 26115 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:43.912 INFO [checkout] Order 90252 accepted in 155ms
+2026-05-12 14:40:47.118 INFO [checkout] Order 84774 accepted in 72ms
+2026-05-12 14:40:47.300 ERROR [checkout] Order 55355 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:50.300 ERROR [checkout] Order 30775 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:51.946 INFO [checkout] Order 31765 accepted in 118ms
+2026-05-12 14:40:52.300 ERROR [checkout] Order 77951 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:53.041 INFO [checkout] Order 83873 accepted in 158ms
+2026-05-12 14:40:53.300 ERROR [checkout] Order 40571 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:53.986 INFO [catalog] GET /items/629 status 200 in 19ms
+2026-05-12 14:40:54.300 ERROR [checkout] Order 96142 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:54.388 INFO [checkout] Order 30607 accepted in 72ms
+2026-05-12 14:40:54.654 INFO [catalog] GET /items/66 status 200 in 8ms
+2026-05-12 14:40:55.920 INFO [checkout] Order 39474 accepted in 148ms
+2026-05-12 14:40:56.680 INFO [checkout] Order 59826 accepted in 85ms
+2026-05-12 14:40:57.132 INFO [checkout] Order 99818 accepted in 63ms
+2026-05-12 14:40:57.300 ERROR [checkout] Order 95886 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:58.300 ERROR [checkout] Order 18597 failed: could not get a database connection within 3000ms
+2026-05-12 14:40:59.300 ERROR [checkout] Order 21055 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=89
+2026-05-12 14:41:01.711 INFO [checkout] Order 92757 accepted in 109ms
+2026-05-12 14:41:03.010 INFO [catalog] GET /items/93 status 200 in 25ms
+2026-05-12 14:41:03.300 ERROR [checkout] Order 47808 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:05.332 INFO [checkout] Order 25820 accepted in 135ms
+2026-05-12 14:41:06.747 INFO [catalog] GET /items/132 status 200 in 25ms
+2026-05-12 14:41:07.300 ERROR [checkout] Order 23002 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:08.148 INFO [checkout] Order 45343 accepted in 139ms
+2026-05-12 14:41:08.300 ERROR [checkout] Order 59847 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:08.680 INFO [catalog] GET /items/765 status 200 in 15ms
+2026-05-12 14:41:09.300 ERROR [checkout] Order 27349 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:09.606 INFO [checkout] Order 88932 accepted in 115ms
+2026-05-12 14:41:10.508 INFO [catalog] GET /items/684 status 200 in 4ms
+2026-05-12 14:41:13.300 ERROR [checkout] Order 85541 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:13.993 INFO [checkout] Order 19322 accepted in 139ms
+2026-05-12 14:41:14.511 INFO [checkout] Order 85089 accepted in 57ms
+2026-05-12 14:41:16.359 INFO [catalog] GET /items/402 status 200 in 36ms
+2026-05-12 14:41:16.600 WARN [gateway] Circuit breaker opened for checkout after 33 failures
+2026-05-12 14:41:16.628 INFO [checkout] Order 24070 accepted in 96ms
+2026-05-12 14:41:17.300 ERROR [checkout] Order 53573 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:18.300 ERROR [checkout] Order 71334 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:18.462 INFO [checkout] Order 83329 accepted in 44ms
+2026-05-12 14:41:20.300 ERROR [checkout] Order 60747 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:20.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:41:21.508 INFO [catalog] GET /items/193 status 200 in 10ms
+2026-05-12 14:41:22.300 ERROR [checkout] Order 48945 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:23.300 ERROR [checkout] Order 76286 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:23.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:41:27.300 ERROR [checkout] Order 40887 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:29.300 ERROR [checkout] Order 47837 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:30.300 ERROR [checkout] Order 17128 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:30.383 INFO [catalog] GET /items/204 status 200 in 6ms
+2026-05-12 14:41:31.300 ERROR [checkout] Order 17387 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:32.300 ERROR [checkout] Order 62726 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:33.300 ERROR [checkout] Order 86810 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:33.373 INFO [checkout] Order 12170 accepted in 141ms
+2026-05-12 14:41:34.477 INFO [catalog] GET /items/546 status 200 in 36ms
+2026-05-12 14:41:35.300 ERROR [checkout] Order 27909 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:37.300 ERROR [checkout] Order 98685 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:38.300 ERROR [checkout] Order 21380 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:39.300 ERROR [checkout] Order 93926 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:40.300 ERROR [checkout] Order 65827 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:41.052 INFO [catalog] GET /items/59 status 200 in 23ms
+2026-05-12 14:41:41.300 ERROR [checkout] Order 47058 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:41.600 WARN [gateway] Circuit breaker opened for checkout after 40 failures
+2026-05-12 14:41:43.300 ERROR [checkout] Order 35995 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:44.410 INFO [catalog] GET /items/35 status 200 in 20ms
+2026-05-12 14:41:45.037 INFO [checkout] Order 59891 accepted in 93ms
+2026-05-12 14:41:46.331 INFO [catalog] GET /items/338 status 200 in 21ms
+2026-05-12 14:41:47.300 ERROR [checkout] Order 98996 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:47.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:41:47.345 INFO [checkout] Order 10937 accepted in 120ms
+2026-05-12 14:41:48.300 ERROR [checkout] Order 11234 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:51.300 ERROR [checkout] Order 82528 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:51.534 INFO [checkout] Order 27161 accepted in 61ms
+2026-05-12 14:41:53.300 ERROR [checkout] Order 15178 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:55.300 ERROR [checkout] Order 88157 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:57.300 ERROR [checkout] Order 41681 failed: could not get a database connection within 3000ms
+2026-05-12 14:41:57.600 WARN [gateway] Circuit breaker opened for checkout after 24 failures
+2026-05-12 14:41:57.784 INFO [checkout] Order 59324 accepted in 68ms
+2026-05-12 14:41:58.300 ERROR [checkout] Order 44690 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:00.300 ERROR [checkout] Order 62302 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=27
+2026-05-12 14:42:00.968 INFO [checkout] Order 36921 accepted in 59ms
+2026-05-12 14:42:01.300 ERROR [checkout] Order 34537 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:02.230 INFO [catalog] GET /items/203 status 200 in 12ms
+2026-05-12 14:42:02.269 INFO [checkout] Order 82804 accepted in 57ms
+2026-05-12 14:42:02.300 ERROR [checkout] Order 40988 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:03.300 ERROR [checkout] Order 90917 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:03.726 INFO [catalog] GET /items/895 status 200 in 21ms
+2026-05-12 14:42:04.791 INFO [checkout] Order 41878 accepted in 141ms
+2026-05-12 14:42:05.038 INFO [catalog] GET /items/601 status 200 in 6ms
+2026-05-12 14:42:05.300 ERROR [checkout] Order 86082 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:05.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:05.714 INFO [checkout] Order 40456 accepted in 71ms
+2026-05-12 14:42:06.300 ERROR [checkout] Order 31235 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:07.183 INFO [catalog] GET /items/568 status 200 in 12ms
+2026-05-12 14:42:09.300 ERROR [checkout] Order 59251 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:10.300 ERROR [checkout] Order 12762 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:10.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:11.090 INFO [catalog] GET /items/333 status 200 in 14ms
+2026-05-12 14:42:14.300 ERROR [checkout] Order 57626 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:14.998 INFO [checkout] Order 70698 accepted in 97ms
+2026-05-12 14:42:15.600 WARN [gateway] Circuit breaker opened for checkout after 36 failures
+2026-05-12 14:42:16.300 ERROR [checkout] Order 40926 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:17.146 INFO [checkout] Order 35651 accepted in 37ms
+2026-05-12 14:42:17.300 ERROR [checkout] Order 28626 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:19.231 INFO [checkout] Order 67187 accepted in 82ms
+2026-05-12 14:42:19.300 ERROR [checkout] Order 35129 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:21.594 INFO [checkout] Order 69803 accepted in 104ms
+2026-05-12 14:42:23.819 INFO [checkout] Order 71539 accepted in 54ms
+2026-05-12 14:42:25.300 ERROR [checkout] Order 91194 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:25.633 INFO [checkout] Order 57369 accepted in 61ms
+2026-05-12 14:42:26.300 ERROR [checkout] Order 55744 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:26.881 INFO [catalog] GET /items/816 status 200 in 22ms
+2026-05-12 14:42:28.300 ERROR [checkout] Order 20841 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:28.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:29.942 INFO [checkout] Order 64503 accepted in 136ms
+2026-05-12 14:42:30.300 ERROR [checkout] Order 22476 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:31.393 INFO [checkout] Order 68236 accepted in 113ms
+2026-05-12 14:42:32.300 ERROR [checkout] Order 47189 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:34.300 ERROR [checkout] Order 76189 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:34.956 INFO [checkout] Order 92541 accepted in 70ms
+2026-05-12 14:42:38.660 INFO [checkout] Order 22525 accepted in 121ms
+2026-05-12 14:42:40.973 INFO [catalog] GET /items/714 status 200 in 7ms
+2026-05-12 14:42:41.300 ERROR [checkout] Order 91037 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:43.300 ERROR [checkout] Order 32791 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:43.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:44.300 ERROR [checkout] Order 14270 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:45.300 ERROR [checkout] Order 43282 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:45.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:46.300 ERROR [checkout] Order 52689 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:47.170 INFO [checkout] Order 47838 accepted in 71ms
+2026-05-12 14:42:49.079 INFO [checkout] Order 26710 accepted in 145ms
+2026-05-12 14:42:51.246 INFO [catalog] GET /items/522 status 200 in 23ms
+2026-05-12 14:42:51.300 ERROR [checkout] Order 95193 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:52.300 ERROR [checkout] Order 96227 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:53.300 ERROR [checkout] Order 72995 failed: could not get a database connection within 3000ms
+2026-05-12 14:42:53.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:42:53.577 INFO [checkout] Order 33694 accepted in 76ms
+2026-05-12 14:42:58.173 INFO [checkout] Order 38817 accepted in 159ms
+2026-05-12 14:42:58.300 ERROR [checkout] Order 82343 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:00.300 ERROR [checkout] Order 93830 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=55
+2026-05-12 14:43:01.007 INFO [catalog] GET /items/217 status 200 in 28ms
+2026-05-12 14:43:01.300 ERROR [checkout] Order 16465 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:02.300 ERROR [checkout] Order 98933 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:03.300 ERROR [checkout] Order 56230 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:04.300 ERROR [checkout] Order 52408 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:04.632 INFO [checkout] Order 95019 accepted in 160ms
+2026-05-12 14:43:05.155 WARN [catalog] Slow image fetch for item 893: 1107ms
+2026-05-12 14:43:06.300 ERROR [checkout] Order 49273 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:06.380 INFO [checkout] Order 24495 accepted in 96ms
+2026-05-12 14:43:08.076 INFO [checkout] Order 14450 accepted in 157ms
+2026-05-12 14:43:09.300 ERROR [checkout] Order 28379 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:09.572 INFO [catalog] GET /items/898 status 200 in 37ms
+2026-05-12 14:43:10.300 ERROR [checkout] Order 78326 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:10.467 INFO [checkout] Order 52541 accepted in 74ms
+2026-05-12 14:43:11.300 ERROR [checkout] Order 78985 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:13.020 INFO [checkout] Order 87057 accepted in 139ms
+2026-05-12 14:43:13.300 ERROR [checkout] Order 49439 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:15.300 ERROR [checkout] Order 68988 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:17.151 INFO [checkout] Order 59545 accepted in 90ms
+2026-05-12 14:43:18.300 ERROR [checkout] Order 57864 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:19.300 ERROR [checkout] Order 84683 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:19.716 INFO [checkout] Order 13728 accepted in 94ms
+2026-05-12 14:43:22.090 INFO [catalog] GET /items/153 status 200 in 37ms
+2026-05-12 14:43:22.300 ERROR [checkout] Order 42942 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:23.326 INFO [checkout] Order 75832 accepted in 113ms
+2026-05-12 14:43:24.300 ERROR [checkout] Order 32910 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:24.497 INFO [checkout] Order 37602 accepted in 155ms
+2026-05-12 14:43:25.300 ERROR [checkout] Order 38576 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:26.300 ERROR [checkout] Order 46195 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:27.321 INFO [catalog] GET /items/182 status 200 in 27ms
+2026-05-12 14:43:28.300 ERROR [checkout] Order 97002 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:30.614 INFO [checkout] Order 74319 accepted in 96ms
+2026-05-12 14:43:31.044 INFO [checkout] Order 24566 accepted in 86ms
+2026-05-12 14:43:35.300 ERROR [checkout] Order 72416 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:35.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:43:35.356 INFO [checkout] Order 61900 accepted in 142ms
+2026-05-12 14:43:36.300 ERROR [checkout] Order 33263 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:38.300 ERROR [checkout] Order 60307 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:40.300 ERROR [checkout] Order 49881 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:41.162 INFO [checkout] Order 66723 accepted in 123ms
+2026-05-12 14:43:41.300 ERROR [checkout] Order 22312 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:42.300 ERROR [checkout] Order 31104 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:43.396 WARN [catalog] Slow image fetch for item 357: 1753ms
+2026-05-12 14:43:43.587 INFO [checkout] Order 76049 accepted in 91ms
+2026-05-12 14:43:45.300 ERROR [checkout] Order 61484 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:45.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:43:45.348 INFO [catalog] GET /items/338 status 200 in 29ms
+2026-05-12 14:43:46.300 ERROR [checkout] Order 84423 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:46.510 INFO [catalog] GET /items/817 status 200 in 23ms
+2026-05-12 14:43:47.195 INFO [checkout] Order 54518 accepted in 100ms
+2026-05-12 14:43:48.300 ERROR [checkout] Order 27233 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:49.182 INFO [checkout] Order 57584 accepted in 137ms
+2026-05-12 14:43:49.300 ERROR [checkout] Order 25710 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:50.300 ERROR [checkout] Order 41196 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:51.036 INFO [checkout] Order 11958 accepted in 77ms
+2026-05-12 14:43:52.300 ERROR [checkout] Order 96092 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:52.950 INFO [checkout] Order 73573 accepted in 103ms
+2026-05-12 14:43:53.300 ERROR [checkout] Order 88907 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:56.300 ERROR [checkout] Order 48695 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:56.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:43:57.300 ERROR [checkout] Order 41632 failed: could not get a database connection within 3000ms
+2026-05-12 14:43:57.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:43:59.300 ERROR [checkout] Order 13719 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:00.264 INFO [checkout] Order 47176 accepted in 114ms
+2026-05-12 14:44:00.300 ERROR [checkout] Order 24156 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=79
+2026-05-12 14:44:01.300 ERROR [checkout] Order 45026 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:02.287 INFO [catalog] GET /items/546 status 200 in 26ms
+2026-05-12 14:44:02.994 INFO [checkout] Order 58316 accepted in 129ms
+2026-05-12 14:44:03.300 ERROR [checkout] Order 41048 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:04.160 INFO [checkout] Order 93204 accepted in 143ms
+2026-05-12 14:44:05.300 ERROR [checkout] Order 81799 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:07.300 ERROR [checkout] Order 50955 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:08.300 ERROR [checkout] Order 83955 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:09.300 ERROR [checkout] Order 98248 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:10.300 ERROR [checkout] Order 69119 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:11.238 INFO [checkout] Order 56506 accepted in 63ms
+2026-05-12 14:44:11.300 ERROR [checkout] Order 88810 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:12.600 WARN [gateway] Circuit breaker opened for checkout after 29 failures
+2026-05-12 14:44:12.746 WARN [catalog] Slow image fetch for item 563: 915ms
+2026-05-12 14:44:13.470 INFO [checkout] Order 27854 accepted in 41ms
+2026-05-12 14:44:14.300 ERROR [checkout] Order 62515 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:15.300 ERROR [checkout] Order 37414 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:16.300 ERROR [checkout] Order 12973 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:17.001 INFO [checkout] Order 80824 accepted in 145ms
+2026-05-12 14:44:18.300 ERROR [checkout] Order 60945 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:18.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:44:18.748 INFO [catalog] GET /items/457 status 200 in 18ms
+2026-05-12 14:44:19.024 INFO [checkout] Order 49960 accepted in 81ms
+2026-05-12 14:44:19.300 ERROR [checkout] Order 41116 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:20.300 ERROR [checkout] Order 67186 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:22.300 ERROR [checkout] Order 69876 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:23.300 ERROR [checkout] Order 54978 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:24.300 ERROR [checkout] Order 17225 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:24.757 INFO [checkout] Order 74842 accepted in 124ms
+2026-05-12 14:44:26.182 INFO [checkout] Order 78682 accepted in 46ms
+2026-05-12 14:44:27.270 INFO [checkout] Order 52058 accepted in 105ms
+2026-05-12 14:44:27.600 WARN [gateway] Circuit breaker opened for checkout after 20 failures
+2026-05-12 14:44:28.300 ERROR [checkout] Order 52503 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:28.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:44:28.411 INFO [catalog] GET /items/714 status 200 in 17ms
+2026-05-12 14:44:28.622 INFO [checkout] Order 80793 accepted in 60ms
+2026-05-12 14:44:29.300 ERROR [checkout] Order 26049 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:30.300 ERROR [checkout] Order 87830 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:31.225 INFO [checkout] Order 20173 accepted in 75ms
+2026-05-12 14:44:31.300 ERROR [checkout] Order 48012 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:33.300 ERROR [checkout] Order 82913 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:33.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:44:33.387 INFO [checkout] Order 57992 accepted in 102ms
+2026-05-12 14:44:34.300 ERROR [checkout] Order 90320 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:35.648 INFO [checkout] Order 17074 accepted in 155ms
+2026-05-12 14:44:36.006 INFO [checkout] Order 24404 accepted in 45ms
+2026-05-12 14:44:36.300 ERROR [checkout] Order 97256 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:37.300 ERROR [checkout] Order 39551 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:38.300 ERROR [checkout] Order 10860 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:38.429 INFO [catalog] GET /items/681 status 200 in 39ms
+2026-05-12 14:44:39.049 INFO [catalog] GET /items/296 status 200 in 5ms
+2026-05-12 14:44:39.300 ERROR [checkout] Order 40589 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:39.399 INFO [checkout] Order 66907 accepted in 126ms
+2026-05-12 14:44:40.300 ERROR [checkout] Order 20558 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:40.600 WARN [gateway] Circuit breaker opened for checkout after 31 failures
+2026-05-12 14:44:41.108 INFO [catalog] GET /items/329 status 200 in 40ms
+2026-05-12 14:44:41.383 INFO [checkout] Order 11603 accepted in 56ms
+2026-05-12 14:44:43.300 ERROR [checkout] Order 47254 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:43.663 INFO [checkout] Order 43125 accepted in 151ms
+2026-05-12 14:44:44.300 ERROR [checkout] Order 73051 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:45.300 ERROR [checkout] Order 30103 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:45.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:44:48.600 WARN [gateway] Circuit breaker opened for checkout after 25 failures
+2026-05-12 14:44:49.300 ERROR [checkout] Order 76506 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:49.928 INFO [checkout] Order 58304 accepted in 109ms
+2026-05-12 14:44:52.148 INFO [catalog] GET /items/51 status 200 in 32ms
+2026-05-12 14:44:52.300 ERROR [checkout] Order 58612 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:53.300 ERROR [checkout] Order 12016 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:55.300 ERROR [checkout] Order 95479 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:55.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:44:56.300 ERROR [checkout] Order 11304 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:57.300 ERROR [checkout] Order 72747 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:58.300 ERROR [checkout] Order 19714 failed: could not get a database connection within 3000ms
+2026-05-12 14:44:58.600 WARN [gateway] Circuit breaker opened for checkout after 27 failures
+2026-05-12 14:44:59.300 ERROR [checkout] Order 49690 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:00.160 INFO [catalog] GET /items/733 status 200 in 21ms
+2026-05-12 14:45:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=82
+2026-05-12 14:45:03.160 INFO [checkout] Order 64217 accepted in 112ms
+2026-05-12 14:45:05.170 INFO [checkout] Order 60051 accepted in 91ms
+2026-05-12 14:45:05.300 ERROR [checkout] Order 26443 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:06.074 INFO [checkout] Order 91200 accepted in 75ms
+2026-05-12 14:45:07.300 ERROR [checkout] Order 38298 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:07.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:45:08.300 ERROR [checkout] Order 86811 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:09.500 INFO [checkout] Order 83098 accepted in 89ms
+2026-05-12 14:45:10.036 INFO [checkout] Order 90783 accepted in 50ms
+2026-05-12 14:45:10.300 ERROR [checkout] Order 92648 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:11.256 INFO [catalog] GET /items/850 status 200 in 37ms
+2026-05-12 14:45:11.300 ERROR [checkout] Order 75405 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:13.088 INFO [checkout] Order 28768 accepted in 45ms
+2026-05-12 14:45:15.300 ERROR [checkout] Order 49460 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:15.585 INFO [checkout] Order 73142 accepted in 135ms
+2026-05-12 14:45:16.123 INFO [catalog] GET /items/853 status 200 in 16ms
+2026-05-12 14:45:18.300 ERROR [checkout] Order 30735 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:18.932 INFO [checkout] Order 26734 accepted in 58ms
+2026-05-12 14:45:19.561 INFO [checkout] Order 73910 accepted in 85ms
+2026-05-12 14:45:20.300 ERROR [checkout] Order 90933 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:21.300 ERROR [checkout] Order 97776 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:24.721 INFO [catalog] GET /items/340 status 200 in 7ms
+2026-05-12 14:45:26.300 ERROR [checkout] Order 47291 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:27.300 ERROR [checkout] Order 61943 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:27.740 INFO [checkout] Order 57935 accepted in 98ms
+2026-05-12 14:45:28.901 INFO [checkout] Order 81633 accepted in 78ms
+2026-05-12 14:45:29.062 INFO [checkout] Order 36671 accepted in 150ms
+2026-05-12 14:45:29.450 INFO [catalog] GET /items/522 status 200 in 14ms
+2026-05-12 14:45:30.563 INFO [checkout] Order 27024 accepted in 38ms
+2026-05-12 14:45:31.300 ERROR [checkout] Order 64776 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:33.564 INFO [checkout] Order 24272 accepted in 112ms
+2026-05-12 14:45:34.185 INFO [checkout] Order 27026 accepted in 115ms
+2026-05-12 14:45:35.300 ERROR [checkout] Order 13262 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:36.300 ERROR [checkout] Order 87766 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:36.698 INFO [checkout] Order 28905 accepted in 46ms
+2026-05-12 14:45:37.300 ERROR [checkout] Order 15596 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:37.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:45:38.300 ERROR [checkout] Order 30310 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:40.300 ERROR [checkout] Order 62980 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:40.600 WARN [gateway] Circuit breaker opened for checkout after 27 failures
+2026-05-12 14:45:41.735 INFO [checkout] Order 13802 accepted in 68ms
+2026-05-12 14:45:48.300 ERROR [checkout] Order 90610 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:49.300 ERROR [checkout] Order 30725 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:50.300 ERROR [checkout] Order 14005 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:52.008 INFO [checkout] Order 57459 accepted in 71ms
+2026-05-12 14:45:53.300 ERROR [checkout] Order 80952 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:54.889 INFO [catalog] GET /items/446 status 200 in 20ms
+2026-05-12 14:45:55.300 ERROR [checkout] Order 21277 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:55.585 INFO [catalog] GET /items/18 status 200 in 38ms
+2026-05-12 14:45:55.816 INFO [checkout] Order 47420 accepted in 86ms
+2026-05-12 14:45:56.465 INFO [catalog] GET /items/219 status 200 in 10ms
+2026-05-12 14:45:56.588 INFO [checkout] Order 46040 accepted in 158ms
+2026-05-12 14:45:57.346 INFO [catalog] GET /items/438 status 200 in 3ms
+2026-05-12 14:45:58.300 ERROR [checkout] Order 15797 failed: could not get a database connection within 3000ms
+2026-05-12 14:45:58.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:46:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=61
+2026-05-12 14:46:00.599 INFO [catalog] GET /items/783 status 200 in 31ms
+2026-05-12 14:46:01.300 ERROR [checkout] Order 82723 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:02.300 ERROR [checkout] Order 23892 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:02.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:46:03.669 INFO [catalog] GET /items/6 status 200 in 30ms
+2026-05-12 14:46:04.300 ERROR [checkout] Order 45121 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:06.300 ERROR [checkout] Order 34785 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:06.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:46:07.000 INFO [checkout] Order 66424 accepted in 70ms
+2026-05-12 14:46:07.300 ERROR [checkout] Order 69214 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:08.300 ERROR [checkout] Order 93281 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:09.379 INFO [checkout] Order 86495 accepted in 133ms
+2026-05-12 14:46:11.300 ERROR [checkout] Order 81790 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:12.300 ERROR [checkout] Order 11833 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:13.300 ERROR [checkout] Order 49131 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:14.300 ERROR [checkout] Order 98773 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:16.300 ERROR [checkout] Order 21243 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:16.869 INFO [checkout] Order 89354 accepted in 68ms
+2026-05-12 14:46:18.848 INFO [checkout] Order 44211 accepted in 134ms
+2026-05-12 14:46:19.600 WARN [gateway] Circuit breaker opened for checkout after 26 failures
+2026-05-12 14:46:20.300 ERROR [checkout] Order 81839 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:22.300 ERROR [checkout] Order 41072 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:23.300 ERROR [checkout] Order 97821 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:24.300 ERROR [checkout] Order 28119 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:25.300 ERROR [checkout] Order 22704 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:26.300 ERROR [checkout] Order 85876 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:27.164 INFO [checkout] Order 10409 accepted in 83ms
+2026-05-12 14:46:28.300 ERROR [checkout] Order 52185 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:29.300 ERROR [checkout] Order 53084 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:34.600 WARN [gateway] Circuit breaker opened for checkout after 33 failures
+2026-05-12 14:46:38.300 ERROR [checkout] Order 79198 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:38.881 INFO [checkout] Order 67957 accepted in 40ms
+2026-05-12 14:46:39.300 ERROR [checkout] Order 15448 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:40.300 ERROR [checkout] Order 86933 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:40.861 INFO [checkout] Order 92645 accepted in 117ms
+2026-05-12 14:46:43.300 ERROR [checkout] Order 20484 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:46.721 INFO [checkout] Order 50620 accepted in 49ms
+2026-05-12 14:46:47.664 INFO [checkout] Order 89181 accepted in 140ms
+2026-05-12 14:46:48.300 ERROR [checkout] Order 97400 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:49.669 INFO [checkout] Order 24116 accepted in 148ms
+2026-05-12 14:46:50.300 ERROR [checkout] Order 81098 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:50.600 WARN [gateway] Circuit breaker opened for checkout after 39 failures
+2026-05-12 14:46:51.300 ERROR [checkout] Order 89591 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:52.524 WARN [catalog] Slow image fetch for item 389: 1840ms
+2026-05-12 14:46:52.547 INFO [checkout] Order 47663 accepted in 98ms
+2026-05-12 14:46:53.600 WARN [gateway] Circuit breaker opened for checkout after 23 failures
+2026-05-12 14:46:54.647 INFO [checkout] Order 94433 accepted in 116ms
+2026-05-12 14:46:56.256 INFO [checkout] Order 75008 accepted in 129ms
+2026-05-12 14:46:58.300 ERROR [checkout] Order 98505 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:59.300 ERROR [checkout] Order 53492 failed: could not get a database connection within 3000ms
+2026-05-12 14:46:59.699 INFO [checkout] Order 89115 accepted in 55ms
+2026-05-12 14:47:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=26
+2026-05-12 14:47:01.293 INFO [checkout] Order 59917 accepted in 150ms
+2026-05-12 14:47:02.300 ERROR [checkout] Order 84608 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:03.300 ERROR [checkout] Order 61671 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:04.300 ERROR [checkout] Order 73022 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:04.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:08.300 ERROR [checkout] Order 26806 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:08.680 INFO [checkout] Order 83007 accepted in 53ms
+2026-05-12 14:47:09.300 ERROR [checkout] Order 32680 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:09.384 INFO [catalog] GET /items/192 status 200 in 11ms
+2026-05-12 14:47:09.800 INFO [checkout] Order 28563 accepted in 118ms
+2026-05-12 14:47:10.217 INFO [checkout] Order 14786 accepted in 72ms
+2026-05-12 14:47:11.360 INFO [catalog] GET /items/135 status 200 in 10ms
+2026-05-12 14:47:15.300 ERROR [checkout] Order 14447 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:16.300 ERROR [checkout] Order 45473 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:16.956 INFO [checkout] Order 64726 accepted in 100ms
+2026-05-12 14:47:17.300 ERROR [checkout] Order 28157 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:18.772 INFO [checkout] Order 42924 accepted in 97ms
+2026-05-12 14:47:19.300 ERROR [checkout] Order 69347 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:20.300 ERROR [checkout] Order 24063 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:21.300 ERROR [checkout] Order 41042 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:21.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:21.369 INFO [catalog] GET /items/457 status 200 in 7ms
+2026-05-12 14:47:22.300 ERROR [checkout] Order 18895 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:23.300 ERROR [checkout] Order 77063 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:23.780 INFO [catalog] GET /items/155 status 200 in 35ms
+2026-05-12 14:47:24.300 ERROR [checkout] Order 13423 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:24.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:26.300 ERROR [checkout] Order 29766 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:27.300 ERROR [checkout] Order 65940 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:27.301 INFO [checkout] Order 34162 accepted in 140ms
+2026-05-12 14:47:28.300 ERROR [checkout] Order 66673 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:28.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:29.739 INFO [catalog] GET /items/171 status 200 in 30ms
+2026-05-12 14:47:30.300 ERROR [checkout] Order 23028 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:32.300 ERROR [checkout] Order 54312 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:32.620 INFO [checkout] Order 96057 accepted in 153ms
+2026-05-12 14:47:34.948 INFO [checkout] Order 56353 accepted in 44ms
+2026-05-12 14:47:36.300 ERROR [checkout] Order 70529 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:37.300 ERROR [checkout] Order 43400 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:37.600 WARN [gateway] Circuit breaker opened for checkout after 29 failures
+2026-05-12 14:47:37.939 INFO [checkout] Order 99367 accepted in 156ms
+2026-05-12 14:47:40.300 ERROR [checkout] Order 88228 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:40.819 INFO [checkout] Order 85737 accepted in 124ms
+2026-05-12 14:47:41.495 INFO [catalog] GET /items/93 status 200 in 17ms
+2026-05-12 14:47:41.635 INFO [checkout] Order 95439 accepted in 108ms
+2026-05-12 14:47:42.308 INFO [checkout] Order 21180 accepted in 130ms
+2026-05-12 14:47:43.300 ERROR [checkout] Order 93755 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:44.300 ERROR [checkout] Order 41161 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:47.230 INFO [catalog] GET /items/271 status 200 in 23ms
+2026-05-12 14:47:47.300 ERROR [checkout] Order 62483 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:49.300 ERROR [checkout] Order 53007 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:49.600 WARN [gateway] Circuit breaker opened for checkout after 22 failures
+2026-05-12 14:47:50.300 ERROR [checkout] Order 72447 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:50.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:52.300 ERROR [checkout] Order 65844 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:53.300 ERROR [checkout] Order 74369 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:53.638 INFO [checkout] Order 86568 accepted in 66ms
+2026-05-12 14:47:55.300 ERROR [checkout] Order 61688 failed: could not get a database connection within 3000ms
+2026-05-12 14:47:55.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:47:56.648 INFO [checkout] Order 36461 accepted in 157ms
+2026-05-12 14:47:58.955 INFO [catalog] GET /items/770 status 200 in 38ms
+2026-05-12 14:48:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=42
+2026-05-12 14:48:03.225 INFO [catalog] GET /items/585 status 200 in 36ms
+2026-05-12 14:48:04.300 ERROR [checkout] Order 71184 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:07.254 INFO [catalog] GET /items/430 status 200 in 21ms
+2026-05-12 14:48:08.300 ERROR [checkout] Order 84868 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:09.300 ERROR [checkout] Order 55799 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:11.300 ERROR [checkout] Order 93113 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:13.300 ERROR [checkout] Order 78444 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:14.300 ERROR [checkout] Order 68886 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:15.300 ERROR [checkout] Order 54994 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:15.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:48:15.833 INFO [checkout] Order 77959 accepted in 108ms
+2026-05-12 14:48:16.371 INFO [checkout] Order 55283 accepted in 98ms
+2026-05-12 14:48:17.300 ERROR [checkout] Order 66429 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:18.300 ERROR [checkout] Order 13741 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:18.519 INFO [checkout] Order 12343 accepted in 58ms
+2026-05-12 14:48:19.300 ERROR [checkout] Order 75219 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:20.600 WARN [gateway] Circuit breaker opened for checkout after 21 failures
+2026-05-12 14:48:22.300 ERROR [checkout] Order 38558 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:23.300 ERROR [checkout] Order 91957 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:24.899 INFO [catalog] GET /items/791 status 200 in 13ms
+2026-05-12 14:48:24.901 INFO [checkout] Order 71380 accepted in 115ms
+2026-05-12 14:48:26.300 ERROR [checkout] Order 77656 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:26.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:48:27.441 INFO [catalog] GET /items/545 status 200 in 37ms
+2026-05-12 14:48:29.300 ERROR [checkout] Order 17356 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:29.939 INFO [checkout] Order 10572 accepted in 51ms
+2026-05-12 14:48:30.300 ERROR [checkout] Order 36209 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:30.372 INFO [checkout] Order 22432 accepted in 37ms
+2026-05-12 14:48:31.404 INFO [catalog] GET /items/853 status 200 in 21ms
+2026-05-12 14:48:31.600 WARN [gateway] Circuit breaker opened for checkout after 33 failures
+2026-05-12 14:48:32.300 ERROR [checkout] Order 58351 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:32.632 INFO [catalog] GET /items/836 status 200 in 3ms
+2026-05-12 14:48:32.733 INFO [checkout] Order 66112 accepted in 111ms
+2026-05-12 14:48:33.300 ERROR [checkout] Order 12804 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:33.338 INFO [checkout] Order 66092 accepted in 70ms
+2026-05-12 14:48:33.486 INFO [catalog] GET /items/884 status 200 in 14ms
+2026-05-12 14:48:34.055 INFO [catalog] GET /items/816 status 200 in 9ms
+2026-05-12 14:48:36.149 INFO [checkout] Order 47163 accepted in 119ms
+2026-05-12 14:48:36.300 ERROR [checkout] Order 26328 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:38.300 ERROR [checkout] Order 83344 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:38.403 INFO [catalog] GET /items/510 status 200 in 4ms
+2026-05-12 14:48:39.237 INFO [checkout] Order 69573 accepted in 106ms
+2026-05-12 14:48:39.899 INFO [catalog] GET /items/339 status 200 in 30ms
+2026-05-12 14:48:40.300 ERROR [checkout] Order 84388 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:41.300 ERROR [checkout] Order 39085 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:41.574 INFO [checkout] Order 21448 accepted in 128ms
+2026-05-12 14:48:42.995 INFO [checkout] Order 63151 accepted in 55ms
+2026-05-12 14:48:43.157 INFO [checkout] Order 59663 accepted in 73ms
+2026-05-12 14:48:43.300 ERROR [checkout] Order 53285 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:44.300 ERROR [checkout] Order 58740 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:45.300 ERROR [checkout] Order 49723 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:45.629 INFO [checkout] Order 57745 accepted in 59ms
+2026-05-12 14:48:46.539 INFO [catalog] GET /items/196 status 200 in 6ms
+2026-05-12 14:48:46.858 INFO [checkout] Order 27921 accepted in 117ms
+2026-05-12 14:48:47.300 ERROR [checkout] Order 70069 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:48.300 ERROR [checkout] Order 34671 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:48.602 INFO [catalog] GET /items/30 status 200 in 15ms
+2026-05-12 14:48:49.300 ERROR [checkout] Order 28426 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:50.302 INFO [catalog] GET /items/582 status 200 in 7ms
+2026-05-12 14:48:51.300 ERROR [checkout] Order 48361 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:52.502 INFO [checkout] Order 24185 accepted in 98ms
+2026-05-12 14:48:53.656 INFO [checkout] Order 94602 accepted in 145ms
+2026-05-12 14:48:54.542 INFO [checkout] Order 55971 accepted in 66ms
+2026-05-12 14:48:55.689 INFO [checkout] Order 30204 accepted in 76ms
+2026-05-12 14:48:58.300 ERROR [checkout] Order 84912 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:59.300 ERROR [checkout] Order 30299 failed: could not get a database connection within 3000ms
+2026-05-12 14:48:59.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:49:00.500 DEBUG [db-pool] Pool stats active=5 idle=0 waiting=60
+2026-05-12 14:49:01.362 INFO [catalog] GET /items/600 status 200 in 37ms
+2026-05-12 14:49:03.368 INFO [checkout] Order 69473 accepted in 67ms
+2026-05-12 14:49:04.300 ERROR [checkout] Order 69539 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:04.416 INFO [checkout] Order 83571 accepted in 129ms
+2026-05-12 14:49:06.106 INFO [checkout] Order 13971 accepted in 151ms
+2026-05-12 14:49:06.300 ERROR [checkout] Order 26024 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:09.574 INFO [checkout] Order 43294 accepted in 146ms
+2026-05-12 14:49:09.833 INFO [catalog] GET /items/83 status 200 in 31ms
+2026-05-12 14:49:10.300 ERROR [checkout] Order 34649 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:10.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:49:11.300 ERROR [checkout] Order 20889 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:11.383 INFO [checkout] Order 69076 accepted in 105ms
+2026-05-12 14:49:12.300 ERROR [checkout] Order 62597 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:12.977 INFO [checkout] Order 68800 accepted in 147ms
+2026-05-12 14:49:13.300 ERROR [checkout] Order 24979 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:14.300 ERROR [checkout] Order 68264 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:14.301 INFO [checkout] Order 29040 accepted in 63ms
+2026-05-12 14:49:16.773 INFO [checkout] Order 29367 accepted in 128ms
+2026-05-12 14:49:17.249 INFO [catalog] GET /items/45 status 200 in 10ms
+2026-05-12 14:49:17.300 ERROR [checkout] Order 46022 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:17.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:49:18.300 ERROR [checkout] Order 69354 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:20.300 ERROR [checkout] Order 54525 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:22.514 INFO [checkout] Order 33731 accepted in 114ms
+2026-05-12 14:49:23.194 INFO [checkout] Order 62914 accepted in 139ms
+2026-05-12 14:49:23.300 ERROR [checkout] Order 46241 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:24.300 ERROR [checkout] Order 40911 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:24.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:49:27.684 INFO [checkout] Order 58833 accepted in 45ms
+2026-05-12 14:49:28.300 ERROR [checkout] Order 74180 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:28.773 INFO [checkout] Order 19428 accepted in 36ms
+2026-05-12 14:49:29.300 ERROR [checkout] Order 69528 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:30.778 INFO [checkout] Order 30469 accepted in 35ms
+2026-05-12 14:49:32.169 INFO [checkout] Order 32311 accepted in 55ms
+2026-05-12 14:49:32.300 ERROR [checkout] Order 32883 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:33.300 ERROR [checkout] Order 47581 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:34.300 ERROR [checkout] Order 52845 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:35.399 INFO [catalog] GET /items/323 status 200 in 7ms
+2026-05-12 14:49:36.300 ERROR [checkout] Order 43869 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:37.130 INFO [checkout] Order 88620 accepted in 69ms
+2026-05-12 14:49:37.300 ERROR [checkout] Order 90160 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:42.300 ERROR [checkout] Order 98514 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:42.310 ERROR [checkout] Unhandled PoolTimeoutError
+    at Pool.acquire (pool.js:88)
+    at placeOrder (orders.js:41)
+2026-05-12 14:49:42.561 INFO [checkout] Order 10158 accepted in 125ms
+2026-05-12 14:49:43.300 ERROR [checkout] Order 42128 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:44.192 INFO [catalog] GET /items/406 status 200 in 24ms
+2026-05-12 14:49:47.300 ERROR [checkout] Order 14453 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:48.300 ERROR [checkout] Order 18814 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:49.600 WARN [gateway] Circuit breaker opened for checkout after 24 failures
+2026-05-12 14:49:50.300 ERROR [checkout] Order 93314 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:51.461 INFO [checkout] Order 46486 accepted in 73ms
+2026-05-12 14:49:52.300 ERROR [checkout] Order 67549 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:53.300 ERROR [checkout] Order 70949 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:53.911 INFO [checkout] Order 22743 accepted in 155ms
+2026-05-12 14:49:54.300 ERROR [checkout] Order 43428 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:55.300 ERROR [checkout] Order 44198 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:56.300 ERROR [checkout] Order 95580 failed: could not get a database connection within 3000ms
+2026-05-12 14:49:57.300 ERROR [checkout] Order 12537 failed: could not get a database connection within 3000ms
