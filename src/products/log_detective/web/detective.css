@@ -1,0 +1,17 @@
+:root{--lines:#2a78d6;--errors:#c8362e}
+.wide{max-width:1400px}.head{display:flex;gap:16px;align-items:start}.head h1{margin-right:auto;overflow-wrap:anywhere;min-width:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;margin-top:20px}
+[role=tablist]{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}[role=tab]{border:0;border-radius:0;background:none;padding:9px 12px}[role=tab][aria-selected=true]{box-shadow:inset 0 -3px var(--act);font-weight:600}
+article{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}article h3{margin:2px 0}article p{margin:5px 0}
+.kind{font-size:.87rem;font-weight:600;color:var(--soft)}.kind.bad,.rejected{color:var(--bad)}
+blockquote{margin:6px 0;padding:6px 10px;background:var(--desk);font:13px/1.5 ui-monospace,Menlo,Consolas,monospace}.rejected{text-decoration:line-through}
+.ref{padding:1px 8px;margin:2px;color:var(--act);border-color:var(--act);font-variant-numeric:tabular-nums}
+.viewer .row{margin:0 0 8px}#range{margin-right:auto}
+#lines{list-style:none;margin:0;padding:6px 0;background:var(--desk);height:70vh;overflow:auto;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace}
+#lines li{display:grid;grid-template-columns:62px minmax(0,1fr);white-space:pre-wrap;overflow-wrap:anywhere;padding-right:8px}#lines span{color:var(--soft);user-select:none;padding-left:8px}#lines .hit{background:var(--mark)}
+figure{margin:12px 0}figure h2{margin:0}.legend{display:flex;gap:18px;color:var(--soft);font-size:.87rem}.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}.legend .lines{background:var(--lines)}.legend .errors{background:var(--errors)}
+figure svg{display:block;width:100%;height:180px;margin-top:6px}svg .lines{fill:var(--lines)}svg .errors{fill:var(--errors)}svg text{fill:var(--soft);font-size:12px;font-variant-numeric:tabular-nums}svg .grid{stroke:var(--line)}svg .onset{stroke:var(--ink);stroke-dasharray:4 3}svg .over{fill:transparent}svg .over:hover{fill:rgb(27 36 48/.08)}
+summary{cursor:pointer;color:var(--soft);font-size:.87rem}figure .scroll{max-height:260px;overflow:auto}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;padding:7px 10px;border-radius:5px;font-size:.87rem;white-space:pre-line;z-index:5}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}#lines{height:55vh}}
+@media(max-width:680px){nav a{padding:10px 8px}}

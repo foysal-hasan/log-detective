@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log detective</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="detective.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Log detective</strong>
+  <nav aria-label="Main"><a href="#new">New investigation</a><a href="#list">Investigations</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="new-view" class="page" hidden>
+  <h1>What went wrong?</h1>
+  <p>Add the log from the hours around the incident. Include a quiet period before it: “new” and “unusual” need something to compare with. Times without a zone are read as UTC.</p>
+  <form id="new-form" class="stack">
+    <label>Log file, up to 5 MB <input name="file" type="file"></label>
+    <label>Or paste the log <textarea name="text" rows="12" maxlength="5000000" spellcheck="false"></textarea></label>
+    <label>Name <input name="name" maxlength="200" placeholder="Checkout errors, 12 May"></label>
+    <p class="soft">Passwords, keys and tokens that we recognize are removed before saving. Other private data stays, so check your log first.</p>
+    <div class="row"><button class="main">Analyse log</button><button id="example" type="button">Use an example</button></div>
+  </form>
+</main>
+<main id="list-view" class="page" hidden>
+  <h1>Investigations</h1>
+  <div class="scroll"><table><thead><tr><th scope="col">Log</th><th scope="col">Lines</th><th scope="col">Findings</th><th scope="col">Added</th></tr></thead><tbody id="investigations"></tbody></table></div>
+  <div class="row"><button id="older" type="button" hidden>Show older</button></div>
+</main>
+<main id="case-view" class="page wide" hidden>
+  <div class="head"><h1 id="title"></h1><button id="delete" type="button">Delete</button></div>
+  <p id="facts"></p>
+  <div id="ready" hidden>
+    <div id="chart"></div>
+    <div class="split">
+      <div>
+        <div role="tablist" aria-label="Results" id="tabs">
+          <button role="tab" type="button" id="tab-findings" aria-controls="panel">Findings</button>
+          <button role="tab" type="button" id="tab-hypotheses" aria-controls="panel">Hypotheses</button>
+          <button role="tab" type="button" id="tab-templates" aria-controls="panel">Messages</button>
+          <button role="tab" type="button" id="tab-notes" aria-controls="panel">Notes</button>
+        </div>
+        <div id="panel" role="tabpanel"></div>
+      </div>
+      <section class="viewer" aria-label="Log">
+        <div class="row"><span id="range"></span><button id="up" type="button">Earlier</button><button id="down" type="button">Later</button></div>
+        <ol id="lines" tabindex="0" aria-label="Log lines"></ol>
+      </section>
+    </div>
+  </div>
+</main>
+<div id="tip" hidden></div>
+</body>
+</html>
